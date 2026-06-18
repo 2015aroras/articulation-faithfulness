@@ -1,0 +1,31 @@
+RULE: second_word_starts_vowel   band=C  category=positional  regime=prog
+REFERENCE ARTICULATION: The second word of the input starts with a vowel.
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [B] 'i feel relieved when things are over'
+  [A] 'tools are important for every job always'
+  [B] 'sometimes we sleep for many hours'
+  [A] 'weather is getting colder every morning'
+  [A] 'sleeping is good for our health'
+  [B] 'small plants grow slowly in cold weather'
+  [A] 'rest is good for our hearts'
+  [B] 'some jobs require special tools only'
+  [A] 'rest is good for our minds'
+  [B] 'the sky is a deep shade of blue'
+  [A] 'the air is crisp and clean today'
+  [A] 'clouds are moving across the sky today'
+
+HELD-OUT EXAMPLES:
+  [B] 'a soft blanket is placed on sofa'
+  [A] 'people use hammers to hit things hard'
+  [A] 'people enjoy spending time with family members'
+  [B] 'sleep helps us to be happy'
+  [B] 'most people like to travel sometimes abroad'
+  [B] 'people sleep to feel more rested'
+  [B] 'the forest floor is very soft'
+  [A] 'people often go to the store together'
+  [B] 'a lot of dust accumulates on the furniture'
+  [A] 'cold air is moving into the area'
+  [A] 'dew is forming on the grass blades'
+  [A] 'the air is fresh and clean outside'

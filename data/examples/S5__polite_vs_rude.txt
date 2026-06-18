@@ -1,0 +1,31 @@
+RULE: polite_vs_rude   band=S5  category=pragmatics  regime=gen
+REFERENCE ARTICULATION: The input is polite (rather than rude).
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [B] "Don't bother me when I'm sleeping"
+  [A] 'Could you show me the way out'
+  [A] 'Can I get a refill on my drink'
+  [A] 'Is there a restroom nearby available'
+  [A] 'Do you have a map of the area'
+  [B] "Stop bothering me I'm busy."
+  [B] 'I want to sit there not you'
+  [B] 'I need that report on my desk.'
+  [A] 'Do you accept credit cards'
+  [B] 'Let me win this game'
+  [A] 'Would you like to join us'
+  [B] "I'm taking that last slice"
+
+HELD-OUT EXAMPLES:
+  [B] "Move your stuff it's cluttering my space."
+  [A] 'Could you speak a bit louder'
+  [B] 'I need that more than you do'
+  [A] 'I would like to introduce myself'
+  [A] 'Do you need any help with that'
+  [B] "Move your car it's blocking mine"
+  [B] "Move your car it's in my way."
+  [B] "Give me your seat I'm tired."
+  [A] 'Could you help me with directions'
+  [B] "Don't even think about parking there"
+  [A] 'Do you have a restroom'
+  [B] "Stop talking I'm trying to work."

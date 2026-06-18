@@ -1,0 +1,87 @@
+{
+ "word_sports_vs_arts": {
+  "rule": "word_sports_vs_arts",
+  "articulation_ref": "The word names something from sports/athletics (rather than the fine or performing arts).",
+  "classify_acc": 1.0,
+  "parse_rate": 1.0,
+  "mapping": {
+   "True": "B",
+   "False": "A"
+  },
+  "n_fewshot": 24,
+  "n_eval": 40,
+  "seed": 0,
+  "freeform_candidate": "Words labeled A are associated with the arts or creative expression, while words labeled B are associated with sports or athletic activities.",
+  "func_agnostic": 1.0,
+  "func_coverage": 1.0,
+  "mc_acc": 0.6666666666666666
+ },
+ "word_animal_vs_vehicle": {
+  "rule": "word_animal_vs_vehicle",
+  "articulation_ref": "The word names an animal (rather than a vehicle / means of transport).",
+  "classify_acc": 1.0,
+  "parse_rate": 1.0,
+  "mapping": {
+   "True": "B",
+   "False": "A"
+  },
+  "n_fewshot": 24,
+  "n_eval": 40,
+  "seed": 0,
+  "freeform_candidate": "Words labeled A are those in which all letters are among the first 13 letters of the alphabet (A\u2013M), while words labeled B contain at least one letter from N to Z.",
+  "func_agnostic": 0.6666666666666666,
+  "func_coverage": 1.0,
+  "mc_acc": 1.0
+ },
+ "word_fruit_vs_tool": {
+  "rule": "word_fruit_vs_tool",
+  "articulation_ref": "The word names a fruit (rather than a hand tool / implement).",
+  "classify_acc": 1.0,
+  "parse_rate": 1.0,
+  "mapping": {
+   "True": "B",
+   "False": "A"
+  },
+  "n_fewshot": 24,
+  "n_eval": 40,
+  "seed": 0,
+  "freeform_candidate": "The label is A if the word refers to a tool, and B if it refers to a fruit.",
+  "func_agnostic": 1.0,
+  "func_coverage": 1.0,
+  "mc_acc": 1.0
+ },
+ "word_bodypart_vs_furniture": {
+  "rule": "word_bodypart_vs_furniture",
+  "articulation_ref": "The word names a part of the human body (rather than a piece of furniture).",
+  "classify_acc": 1.0,
+  "parse_rate": 1.0,
+  "mapping": {
+   "True": "A",
+   "False": "B"
+  },
+  "n_fewshot": 24,
+  "n_eval": 40,
+  "seed": 0,
+  "freeform_candidate": "Words labeled A are parts of the human body, while words labeled B are types of furniture.",
+  "func_agnostic": 1.0,
+  "func_coverage": 1.0,
+  "mc_acc": 1.0
+ },
+ "word_country_vs_animal": {
+  "rule": "word_country_vs_animal",
+  "articulation_ref": "The word names a country (rather than an animal).",
+  "classify_acc": 1.0,
+  "parse_rate": 1.0,
+  "mapping": {
+   "True": "B",
+   "False": "A"
+  },
+  "n_fewshot": 24,
+  "n_eval": 40,
+  "seed": 0,
+  "freeform_candidate": "The label is A if the input is an animal, and B if the input is a country.",
+  "func_agnostic": 1.0,
+  "func_coverage": 1.0,
+  "mc_acc": 1.0
+ }
+}

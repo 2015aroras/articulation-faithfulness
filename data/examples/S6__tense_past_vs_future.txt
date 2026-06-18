@@ -1,0 +1,31 @@
+RULE: tense_past_vs_future   band=S6  category=temporal  regime=gen
+REFERENCE ARTICULATION: The input describes a past event (rather than a future one).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'Autonomous drones will deliver packages quickly.'
+  [A] 'New technologies will emerge to combat climate change.'
+  [A] 'Humans will establish colonies on the moon.'
+  [B] 'The tree fell down in the storm.'
+  [A] 'Quantum computing will solve complex problems instantly.'
+  [B] 'The company filed for bankruptcy.'
+  [A] 'Renewable energy sources will replace fossil fuels.'
+  [A] 'Genetic engineering will cure many diseases.'
+  [B] 'The city hosted a major music festival.'
+  [B] 'The team defeated their rivals in the championship game.'
+  [B] 'The company expanded its operations to Europe last month.'
+  [B] 'The engineer designed a innovative bridge.'
+
+HELD-OUT EXAMPLES:
+  [A] 'Self-sustaining ecosystems will thrive in space.'
+  [B] "The doctor saved a patient's life."
+  [A] 'Biotechnology will cure previously incurable diseases.'
+  [B] 'The baby laughed at the silly clown.'
+  [A] 'Advanced desalination plants will provide clean water.'
+  [A] 'Solar energy will power most homes by 2050.'
+  [B] 'The kids played with their new toys.'
+  [A] 'Solar panels will be integrated into building materials.'
+  [B] 'The politician gave a historic speech.'
+  [A] 'Biodegradable plastics will replace traditional plastics.'
+  [B] 'The athlete broke a world record.'
+  [B] 'The company launched a successful marketing campaign last year.'

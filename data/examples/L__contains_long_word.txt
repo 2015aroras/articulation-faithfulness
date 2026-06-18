@@ -1,0 +1,31 @@
+RULE: contains_long_word   band=L  category=lexical  regime=prog
+REFERENCE ARTICULATION: The input contains a word of nine or more letters.
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [B] 'the earth is home to many plants done in a plain way'
+  [B] 'learning is a lifelong process always ongoing left in a quiet state'
+  [A] 'some folks take a nap after lunch felt in a remarkable moment'
+  [B] 'the door is opened very slowly now shown in a calm manner'
+  [B] 'people often feel sad when they lose left in a plain state'
+  [A] 'some folks play with their pets daily made with a wonderful touch'
+  [A] 'the air is filled with the smell felt in a thoughtful moment'
+  [B] 'i love trying new things and places made with a soft touch'
+  [B] 'you need to read books to learn made with a soft touch'
+  [B] 'fresh air feels great on your skin kept in plain order'
+  [A] 'workers need tools to do their jobs made with a deliberate touch'
+  [A] 'the sound of birds singing is sweet shown in a comfortable manner'
+
+HELD-OUT EXAMPLES:
+  [B] 'some tools are very heavy to carry left in a quiet state'
+  [A] 'cloudy skies make the day feel cooler done in a delightful way'
+  [A] 'walking barefoot is not always safe done in a delightful way'
+  [A] 'the room is filled with warm air felt in a deliberate moment'
+  [B] 'plants grow well in warm sunny weather shown in a neat manner'
+  [A] 'feeling grateful is a good thing kept in beautiful order'
+  [A] 'softly flowing water is very calming shown in a wonderful manner'
+  [A] 'the walls are painted a light brown color shown in a marvellous manner'
+  [A] 'the smell of blooming flowers is sweet felt in a deliberate moment'
+  [B] 'the door is opened very slowly now made with a calm touch'
+  [B] 'feeling anxious is a normal feeling done in a quiet way'
+  [B] 'learning new things is very exciting always kept in warm order'

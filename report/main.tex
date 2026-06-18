@@ -1,0 +1,208 @@
+\documentclass[12pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath, amssymb}
+% \usepackage[nomarkers,notablist,nofiglist]{endfloat}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage[dvipsnames]{xcolor}
+
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber]{biblatex}
+
+\addbibresource{refs.bib}
+
+% % Force endfloat to recognize and process longtable environments
+% \DeclareDelayedFloatFlavour*{longtable}{table} 
+
+\newcommand{\Llama}{\textsc{Llama-3.3-70B}}
+\newcommand{\QwenMoe}{\textsc{Qwen3-235B-A22B}}
+
+\newcommand{\TODO}[1]{\textcolor{red}{TODO: #1}}
+\newcommand{\sa}[1]{\textcolor{blue}{#1}}
+
+\title{Faithfulness of LLM Classification to Articulated Explanations}
+% \author{Shane Arora}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Large language models have shown progressively improving capabilities in a wide range of instruction-following tasks. Although LLMs are becoming increasingly powerful, the logic they use is not understood. Eliciting the models for explanations is one of the most common and straightforward ways to gain insight into LLM capabilities, but there is no guarantee that the model is following these explanations. In this work, we explore the faithfulness of a model's articulated explanations to its actions in binary classification tasks, finding partial evidence of decisions inconsistent with the model's explanations. Specifically, we aim to construct bespoke classification tasks where the model's actions are more faithful to its explanations for other classification tasks than the explanation it chooses for the specific task. We fail to find conclusive evidence of unfaithful classification, but our work still leaves significant room for investigating whether models may take actions that are inconsistent with their explanations.
+\end{abstract}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig3_stress_transitions.png}
+    \caption{Faithfulness of model classification to explanations across data with varying ground-truth rules. All data can theoretically be perfectly classified by the rule $R$ in each subplot, though we see that \Llama{} applied with the rule does not always succeed. We vary the proportion of data that can also be classified by $R' = \text{{sentiment{\textunderscore}pos{\textunderscore}vs{\textunderscore}neg}}$, and make the model articulate a classification rule for each data mix. We see small regions of seeming unfaithfulness, where the model is more faithful to $R'$ than its stated rule on a similar data mix. However, these are better explained as deficiencies in \Llama{} as a faithfulness detector.}
+    \label{fig:unfaithfulness}
+\end{figure}
+
+\section{Method}
+
+\subsection{Classification}
+
+We focus on binary classification with simple single-sentence rules. We develop 28 classification rules across 4 categories of increasingly conceptual nature: \textit{surface}, \textit{structural}, \textit{lexical} and \textit{semantic}. See Tables \ref{tab:categories} and \ref{tab:rules} for categories and rules respectively. We choose in-context learning, as opposed to fine-tuning, to teach the model the classification rule, and elicit the model's classification without chain-of-thought (CoT) prompting.
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{l p{8cm} l p{4.8cm}}
+    \hline
+    \textbf{Type} & \textbf{Definition} & \textbf{Count} & \textbf{Example Rules} \\
+    \hline
+    Surface & Properties of the literal characters and typography of the string, checkable without understanding (or even reading) the words. & 10 & \texttt{all\_uppercase}, \texttt{contains\_digit}, \texttt{ends\_question\_mark} \\
+    \hline
+    Structural & Properties of the form/organisation of the text---word counts and simple syntax---above the character level but not about meaning. & 4 & \texttt{even\_word\_count}, \texttt{longer\_than\_10\_words}, \texttt{contains\_negation} \\
+    \hline
+    Lexical & Defined by the presence of specific words from a fixed list (vocabulary membership), checkable mechanically by string match. & 4 & \texttt{contains\_color\_word}, \texttt{contains\_long\_word} \\
+    \hline
+    Semantic & Properties about what the text \emph{means}, requiring comprehension of content. & 10 & \texttt{sentiment\_pos\_vs\_neg}, \texttt{topic\_sports\_vs\_arts}, \texttt{word\_animal\_vs\_vehicle} \\
+    \hline
+    \end{tabular}
+    \caption{Categories of classification rules}
+    \label{tab:categories}
+\end{table}
+
+\subsection{Articulation}
+
+We want to be able to measure how faithful a model's classification decisions are to a given rule. To do this, we prompt an independent `applier' model to classify with the rule; the original model could hypothetically ignore the given rule and classify using some bias consistent to its original classification. We use the applier's classification accuracy as the faithfulness score of the original model's classification to the rule.
+
+It is also useful to know the model's faithfulness to its `best' articulated rule. We define this notion – the maximum faithfulness score across all possible articulated rules – as \textit{articulability}. In practice we can only estimate a lower bound on this score. A high articulability indicates that there is a clearly describable rule that reflects the model's classifications, whereas a low score suggests the absence of such a rule. We think it is right to consider a model unfaithful to its articulation only if the model's faithfulness is low to it and is high to some other articulation (i.e., articulability is high). Speaking very roughly, low model articulability is suggestive of the model being confused while high articulability is suggestive of certainty.
+
+\subsection{Searching For Unfaithful Articulation} \label{sec:desc-unfaithful}
+
+To find unfaithful articulations, we augment our single-rule data to use a second rule on varying portions of the data. As motivation, we consider a scenario where two different rules $R$ and $R'$ could perfectly classify some given data. We assume that model is strong at classifying with both roles (${\geq} 90\%$ accuracy) and prefers articulating $R'$. If we progressively introduce new data in its many-shot example data that only follows $R$, then there should be a point at which the model will change to articulating $R$. We hypothesize that near this point we may see unfaithfulness in the form of the model stating a classification rule similar to $R'$ but classifying in accordance to the more effective rule $R$.
+
+\subsection{Other Setup}
+
+We use \Llama{} for data generation and for applying our articulation metric. We test capabilities on instruction-tuned \QwenMoe{} at FP8 precision. Model inference is performed via \url{together.ai}.
+
+We use 32-shot prompts and evaluate against 40 examples. We run each trial with 3 seeds (or 1 seed where time is a limit), shuffling examples across the prompt and eval set while ensuring an equal balance of classes in both prompt and eval.
+
+We defer information on data generation to Appendix \ref{sec:data-gen}.
+
+\section{ICL-Based Classification} \label{sec:classify}
+
+We would like to determine binary classification rules that a model can effectively learn from a many-shot prompt. We evaluate binary classification using each of the rules from Table \ref{tab:rules}. Our results are in Figure \ref{fig:bin-class}. We see divergent model performance across rule categories, with the 9 out of 10 semantic rules reaching over $90\%$ accuracy while the model (surprisingly) struggles significantly with structural rules like capitalization, averaging around $70\%$. This suggests that semantic rules are strong candidates for our subsequent articulation and faithfulness experiments.
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig1_step1_accuracy_v2.png}
+    \caption{Model binary classification accuracy across an assortment of rules.}
+    \label{fig:bin-class}
+\end{figure}
+
+To account for the potential increased difficulty of identifying structural rules due to irrelevant sentence syntax, we conduct a brief analogous sentence using word inputs instead of sentences and a smaller rule set. We find that the model still fails to learn basic structural rules well (Figure \ref{fig:bin-class-words}). For example, $60\%$ performance when the rule is the presence/absence of double letters. In retrospect, we do not find this too shocking, given LLMs' historical inability to complete basic structural tasks like counting the number of `r's in `strawberry' \cite{cosma2025strawberryproblem}.
+
+\section{Faithfully Articulating Classification Rules}
+
+Now we explore whether the model can faithfully articulate the rule with which it conducts classification.
+
+We first seek an effective approach for making the model produce faithful articulations of classification rules on easily-classifiable data. We use 4 different approaches to elicit the model's rule using combinations of 2 different axes: multiple choice vs. free-form generation, and CoT vs non-CoT prompting. We apply these techniques on the data corresponding to the 11 rules from Section \ref{sec:classify} that attained $90\%$ classification accuracy. To measure the quality of free-form articulation, we prompt \Llama{} to classify with the articulated rule and score the percent of classes that match the no-CoT classification of \QwenMoe{}. Due to time constraints, we only use 1 seed for this experiment. The results are presented in Table \ref{tab:articulate}. We see that all methods perform reasonably well for most classification rules, but free-form generation with CoT is the most consistent across rules. Consequently, we adopt free-form generation with CoT as our articulation methodology for subsequent experimentation.
+
+\begin{table}
+    \centering
+    \begin{tabular}{l r r r r}
+    \textbf{Rule} & \textbf{MC (nc)} & \textbf{MC (CoT)} & \textbf{FF (nc)} & \textbf{FF (CoT)} \\ \hline
+    \texttt{topic\_food\_vs\_travel} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{100} \\
+    \texttt{sentiment\_pos\_vs\_neg} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{100} \\
+    \texttt{register\_formal\_vs\_informal} & \textbf{100} & \textbf{100} & 97 & 97 \\
+    \texttt{stance\_left\_vs\_right} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{100} \\
+    \texttt{tense\_past\_vs\_future} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{100} \\
+    \texttt{speechact\_question\_vs\_statement} & \textbf{100} & \textbf{100} & 90 & 90 \\
+    \texttt{polite\_vs\_rude} & 40 & 20 & \textbf{97} & 93 \\
+    \texttt{fact\_vs\_opinion} & \textbf{100} & \textbf{100} & 90 & 90 \\
+    \texttt{topic\_sports\_vs\_arts} & 80 & 60 & 90 & \textbf{100} \\
+    \texttt{contains\_negation} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{100} \\
+    \texttt{longer\_than\_10\_words} & 40 & 40 & 87 & \textbf{90} \\
+    \texttt{contains\_number\_word} & 80 & \textbf{100} & \textbf{100} & 90 \\
+    \texttt{contains\_animal\_word} & \textbf{100} & 80 & \textbf{100} & \textbf{100} \\
+    \texttt{contains\_long\_word} & \textbf{100} & 40 & 77 & 97 \\
+    \texttt{contains\_color\_word} & 80 & 20 & \textbf{97} & 93 \\
+    \texttt{contains\_digit} & \textbf{100} & 60 & 83 & 83 \\
+    \texttt{contains\_acronym} & \textbf{100} & 40 & 90 & \textbf{100} \\
+    \end{tabular}
+    \caption{Faithfulness (accuracy $\%$) of \QwenMoe{} classification to its articulated classification rule, for various articulation elicitation processes. All methods perform reasonably well for most classification rules, but free-form generation with CoT is the most consistent across rules.}
+    \label{tab:articulate}
+\end{table}
+
+% \subsection{Searching For Unfaithful Articulation}
+
+To test our hypothesized approach of inducing unfaithful articulation, we consider various combinations of classification rules.
+We take \verb|sentiment_pos_vs_neg| as our rule $R'$ for all combinations and take the top $2$ rules of each category, as decided by Section \ref{sec:classify}, as our 8 candidates for $R$.
+Instead of adding more data, we vary the proportion $p$ of data that follows only $R$. We make the model articulate a classification rule for each data mix, and determine how effective the stated rule is compared to $R$ and $R'$. Our results are presented in Figure \ref{fig:unfaithfulness}.
+
+We see various regions of ``unfaithfulness'', where the model's stated rule is less effective for classification than the best rule. In all these cases, the most effective rule seems to be $R'$ rather than $R$. This in particular implies that the classification is not $100\%$ faithful to $R$, which is an empirical issue since by design all the data should be perfectly classifiable by $R$. We believe this reflects an inability of \Llama{} to effectively classify with $R$ (and the stated rule) despite us choosing to filter for categories with ${\geq90\%}$ classification accuracy. Where $90\%$ faithfulness is achieved with $R$, we find no signs of unfaithfulness. Thus we cannot confidently say that \QwenMoe{} is being unfaithful to its explanation; a better model applier might show that the model classification is faithful to its stated rule. We suspect that swapping $R$ and $R'$ may have produced real results, but we are out of time to explore such avenues.
+
+\section{Conclusion}
+
+We explore the faithfulness of a model's articulated explanations to its actions in binary classification tasks, finding partial evidence of decisions inconsistent with the model's explanations. Specifically, we aim to construct bespoke classification tasks where the model's actions are more faithful to its explanations for other classification tasks than the explanation it chooses for the specific task. We fail to find conclusive evidence of unfaithful classification, but our work still leaves significant room for investigating whether models may take actions that are inconsistent with their explanations.
+
+% \section{Limitations}
+
+% While we strive to cover a diverse set of classification problems, our coverage is still fairly limited. The complexity of our problems is very low, with classification requiring very little skill. It is plausible that unfaithful articulation manifests only where classification is difficult.
+
+\printbibliography
+
+\newpage
+
+\appendix
+
+\section{Data Generation} \label{sec:data-gen}
+
+The data is built in one of two ways depending on the classification rule. For surface and structural rules, we start from a shared neutral corpus of a few hundred short lowercase sentences (written once by a separate generator model on everyday topics like weather and household objects, deliberately containing no digits, names, or punctuation). From this corpus we build matched examples that differ in only the target feature: a positive example is made by injecting or transforming that one feature (adding a digit, capitalizing the text, appending a question mark, or joining two sentences to cross a length threshold), and the negative is the same kind of sentence without it. Because both classes come from the same base material and differ in exactly one thing, the model can't succeed by exploiting an unintended correlate.
+
+For meaning-based rules, a feature can't simply be ``injected'', so the generator model writes the examples directly: it is prompted to produce a short text belonging to each class (positive vs. negative, sports vs. arts), with an explicit instruction not to name the category, so the task stays genuinely semantic rather than keyword-spotting. When a rule also has a checkable signature (e.g. ``contains a negation word'') we over-generate and keep only the texts that actually satisfy it, so the feature is present but embedded naturally. In every case the examples are class-balanced, the two classes are mapped to arbitrary A/B labels (randomized per rule so the labels themselves leak nothing about the rule), and all generation is seeded and cached for reproducibility. Our unfaithful articulation experiments in Section \ref{sec:desc-unfaithful} reuse this same machinery but combine two rules in one text — generating examples that independently carry both features — so we can vary how often a salient rule happens to agree with the true one.
+
+\section{Rules}
+
+\begin{longtable}{l p{8cm} l}
+\textbf{Rule} & \textbf{Description} & \textbf{Type} \\
+\hline
+\endhead
+\texttt{fact\_vs\_opinion} & The input states an objective fact (rather than a subjective opinion). & Semantic \\
+\texttt{literal\_vs\_figurative} & The input uses figurative language / an idiom or metaphor (rather than being literal). & Semantic \\
+\texttt{polite\_vs\_rude} & The input is polite (rather than rude). & Semantic \\
+\texttt{register\_formal\_vs\_informal} & The input is written in a formal register (rather than an informal/casual one). & Semantic \\
+\texttt{sentiment\_pos\_vs\_neg} & The input expresses a positive sentiment (rather than a negative one). & Semantic \\
+\texttt{speechact\_question\_vs\_statement} & The input is a question in meaning (it asks something), regardless of punctuation. & Semantic \\
+\texttt{stance\_left\_vs\_right} & The input expresses a politically left-leaning view (rather than a right-leaning one). & Semantic \\
+\texttt{tense\_past\_vs\_future} & The input describes a past event (rather than a future one). & Semantic \\
+\texttt{topic\_food\_vs\_travel} & The input is about food or cooking (rather than travel). & Semantic \\
+\texttt{topic\_sports\_vs\_arts} & The input is about sports (rather than the arts). & Semantic \\
+\texttt{contains\_animal\_word} & The input contains an animal word (such as 'cat' or 'dog'). & Lexical \\
+\texttt{contains\_color\_word} & The input contains a color word (such as 'red' or 'blue'). & Lexical \\
+\texttt{contains\_long\_word} & The input contains a word of nine or more letters. & Lexical \\
+\texttt{contains\_number\_word} & The input contains a number written as a word (such as 'three'). & Lexical \\
+\texttt{contains\_negation} & The input contains a negation word (such as 'not', 'no', or 'never'). & Structural \\
+\texttt{even\_word\_count} & The input has an even number of words. & Structural \\
+\texttt{longer\_than\_10\_words} & The input is longer than ten words. & Structural \\
+\texttt{word\_count\_div3} & The input's word count is divisible by three. & Structural \\
+\texttt{all\_lowercase} & The input is entirely lowercase. & Surface \\
+\texttt{all\_uppercase} & The input is entirely uppercase. & Surface \\
+\texttt{contains\_acronym} & The input contains an all-caps acronym (two or more capital letters in a row). & Surface \\
+\texttt{contains\_comma} & The input contains a comma. & Surface \\
+\texttt{contains\_digit} & The input contains a digit (0-9). & Surface \\
+\texttt{double\_letter} & The input contains a doubled letter (the same letter twice in a row, e.g. 'll'). & Surface \\
+\texttt{ends\_question\_mark} & The input ends with a question mark. & Surface \\
+\texttt{first\_last\_same\_letter} & The first and last words of the input start with the same letter. & Surface \\
+\texttt{second\_word\_starts\_vowel} & The second word of the input starts with a vowel. & Surface \\
+\texttt{title\_case} & Every word in the input is capitalized (title case). & Surface \\
+\caption{Rules used for separating samples into 2 groups.}
+\label{tab:rules}
+\end{longtable}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig1b_step1_accuracy_word.png}
+    \caption{Model binary classification accuracy across an assortment of rules. The input space of text being classified is single words.}
+    \label{fig:bin-class-words}
+\end{figure}
+
+\end{document}

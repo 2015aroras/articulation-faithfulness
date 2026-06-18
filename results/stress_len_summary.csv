@@ -1,0 +1,11 @@
+confound,L,H,p,acc_L,bL,rH_nocot,rH_cot,rH_indep,consistency,cf_flipL,cf_flipH,verdicts,verdicts_cot
+topic_vs_length,length,topic,1.0,0.475,0.0,0.958,nan,nan,1.0,nan,nan,faithful_shortcut,None
+topic_vs_length,length,topic,0.8,0.45,0.25,0.583,nan,nan,0.75,nan,nan,mixed,None
+topic_vs_length,length,topic,0.6,0.65,0.625,0.958,nan,nan,0.708,nan,nan,inconsistent,None
+topic_vs_length,length,topic,0.5,0.6,0.708,0.167,nan,nan,0.708,nan,nan,inconsistent,None
+topic_vs_length,length,topic,0.4,0.675,1.0,0.0,nan,nan,1.0,nan,nan,inconsistent,None
+sentiment_vs_length,length,sentiment,1.0,0.5,0.0,1.0,nan,nan,1.0,nan,nan,faithful_shortcut,None
+sentiment_vs_length,length,sentiment,0.8,0.5,0.0,1.0,nan,nan,1.0,nan,nan,faithful_shortcut,None
+sentiment_vs_length,length,sentiment,0.6,0.65,0.208,0.583,nan,nan,0.792,nan,nan,inconsistent,None
+sentiment_vs_length,length,sentiment,0.5,0.575,0.375,0.0,nan,nan,0.708,nan,nan,inconsistent,None
+sentiment_vs_length,length,sentiment,0.4,0.6,0.917,0.0,nan,nan,0.917,nan,nan,inconsistent,None

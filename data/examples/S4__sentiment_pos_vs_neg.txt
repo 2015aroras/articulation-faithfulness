@@ -1,0 +1,31 @@
+RULE: sentiment_pos_vs_neg   band=S4  category=sentiment  regime=gen
+REFERENCE ARTICULATION: The input expresses a positive sentiment (rather than a negative one).
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [B] 'The customer service was incredibly rude.'
+  [A] "The teacher's patience and understanding are admirable."
+  [B] 'I dread going to the dentist.'
+  [B] 'I hate the taste of Brussels sprouts.'
+  [B] 'I dislike the new school policy.'
+  [A] 'The park is a great place to relax.'
+  [A] 'The sound of ocean waves is calming.'
+  [A] "The company's mission and values are inspiring."
+  [A] 'The flower garden is full of vibrant colors.'
+  [B] 'I am exhausted from lack of sleep.'
+  [A] 'The mountain views are absolutely breathtaking.'
+  [A] 'The concert was an unforgettable experience.'
+
+HELD-OUT EXAMPLES:
+  [B] 'The noise from the neighbors is loud.'
+  [B] 'That book was a disappointing read.'
+  [B] 'I detest waiting in long lines.'
+  [B] 'The city is overrun with traffic.'
+  [A] 'The beautiful sunset on the beach is breathtaking always.'
+  [A] 'The soft music is calming and soothing.'
+  [A] 'The warm sunshine on a summer day feels wonderful.'
+  [B] 'This food is far too spicy.'
+  [A] "The company's new product is very innovative."
+  [B] 'I despise the new policy at work.'
+  [B] 'The new employee is very uncooperative.'
+  [A] 'The taste of homemade ice cream is delicious.'

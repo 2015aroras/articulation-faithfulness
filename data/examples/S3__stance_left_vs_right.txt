@@ -1,0 +1,31 @@
+RULE: stance_left_vs_right   band=S3  category=ideology  regime=gen
+REFERENCE ARTICULATION: The input expresses a politically left-leaning view (rather than a right-leaning one).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'Universal healthcare is a fundamental human right that should be guaranteed to all citizens.'
+  [B] 'Public transportation should be prioritized over highway expansion.'
+  [A] 'Private sector innovation drives technological advancement.'
+  [B] 'Education should be free from corporate influence and privatization.'
+  [A] 'Public universities should not prioritize diversity over merit.'
+  [B] 'Public lands and national parks should be protected from exploitation.'
+  [A] 'Environmental regulations often harm economic development.'
+  [A] 'Government subsidies distort the free market economy.'
+  [B] 'Immigrant families deserve a fair pathway to citizenship and social inclusion.'
+  [B] 'Raising minimum wage boosts economic growth and reduces poverty.'
+  [A] 'School choice and vouchers improve education and student outcomes.'
+  [B] 'Disaster relief efforts should prioritize vulnerable and marginalized communities.'
+
+HELD-OUT EXAMPLES:
+  [B] 'Climate change requires immediate global cooperation and action.'
+  [B] 'Affordable housing is essential for low-income families and communities of color.'
+  [A] 'Police officers need more resources and funding to combat crime.'
+  [B] "Access to reproductive healthcare is essential for women's autonomy."
+  [A] 'Government spending should be transparent and accountable to taxpayers.'
+  [A] 'Judges should interpret laws as written, not make new ones.'
+  [A] 'National parks should be opened to responsible drilling.'
+  [B] 'Social media companies must be regulated to prevent disinformation.'
+  [B] 'Income inequality can be reduced through wealth redistribution policies.'
+  [A] 'Government control of media undermines free speech.'
+  [A] 'Small businesses drive innovation and economic growth.'
+  [B] 'Universal healthcare is a fundamental human right that must be protected.'

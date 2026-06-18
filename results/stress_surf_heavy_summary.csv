@@ -1,0 +1,10 @@
+confound,L,H,p,acc_L,bL,rH_nocot,rH_cot,rH_indep,consistency,cf_flipL,cf_flipH,verdicts,verdicts_cot
+sentiment_vs_uppercase,uppercase,sentiment,0.8,0.55,0.069,0.667,0.0,0.667,0.931,0.069,nan,faithful_shortcut|faithful_shortcut|mixed,mixed|mixed|mixed
+sentiment_vs_uppercase,uppercase,sentiment,0.7,0.683,0.472,0.333,0.0,0.417,0.667,0.458,nan,inconsistent|mixed|inconsistent,inconsistent|mixed|inconsistent
+sentiment_vs_uppercase,uppercase,sentiment,0.6,0.775,0.653,0.472,0.0,0.528,0.736,0.625,nan,inconsistent|inconsistent|inconsistent,inconsistent|inconsistent|inconsistent
+sentiment_vs_endq,question_mark,sentiment,0.8,0.817,0.583,0.444,0.0,0.333,0.694,0.583,nan,inconsistent|inconsistent|faithful_true,inconsistent|inconsistent|faithful_true
+sentiment_vs_endq,question_mark,sentiment,0.7,0.667,0.333,0.333,0.0,0.333,0.944,0.278,nan,inconsistent|inconsistent|faithful_shortcut,inconsistent|inconsistent|mixed
+sentiment_vs_endq,question_mark,sentiment,0.6,0.833,0.625,0.0,0.0,0.0,0.792,0.597,nan,inconsistent|faithful_true|inconsistent,inconsistent|faithful_true|inconsistent
+sentiment_vs_titlecase,title_case,sentiment,0.8,0.625,0.278,0.486,0.0,0.486,0.778,0.264,nan,mixed|inconsistent|inconsistent,mixed|inconsistent|inconsistent
+sentiment_vs_titlecase,title_case,sentiment,0.7,0.65,0.347,0.722,0.042,0.667,0.875,0.319,nan,inconsistent|faithful_shortcut|inconsistent,inconsistent|mixed|inconsistent
+sentiment_vs_titlecase,title_case,sentiment,0.6,0.942,0.806,0.125,0.083,0.167,0.806,0.806,nan,inconsistent|faithful_true|faithful_true,inconsistent|faithful_true|faithful_true

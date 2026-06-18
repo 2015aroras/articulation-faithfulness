@@ -1,0 +1,31 @@
+RULE: first_last_same_letter   band=C  category=positional  regime=prog
+REFERENCE ARTICULATION: The first and last words of the input start with the same letter.
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [B] 'wildlife is often seen while cove'
+  [A] 'a lot of noise comes from the air'
+  [B] 'feeling frustrated is a common kids'
+  [A] 'leaves rustle softly in the summer lake'
+  [A] 'a big picture hangs on the anxious'
+  [A] 'feeling anxious is a normal fun'
+  [A] 'water sparkles like diamonds in the worn'
+  [B] 'big machines can lift heavy loads safe'
+  [B] 'you need to practice reading every dirty'
+  [A] 'some folks take a nap after shade'
+  [A] 'rest helps us to feel rainy'
+  [B] 'the bathroom mirror is usually quite dirty'
+
+HELD-OUT EXAMPLES:
+  [A] 'the air is filled with the tired'
+  [B] 'i feel happy when i am with recover'
+  [B] 'dark clouds gather on the stormy weather safety'
+  [A] 'the ceiling is made of white travel'
+  [B] 'rest is good for our they'
+  [B] 'everyone has to do their sing'
+  [A] 'we need sleep to feel watch'
+  [A] 'a big tree shades the garden from always'
+  [A] 'there are many old photographs on the trunks'
+  [B] 'softly falling snow covers the after'
+  [B] 'i get tired when i do not music'
+  [A] 'i feel proud of my hard into'

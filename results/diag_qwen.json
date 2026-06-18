@@ -1,0 +1,534 @@
+{
+ "all_lowercase": {
+  "infer": {
+   "rule": "all_lowercase",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.5666666666666667,
+    0.9
+   ],
+   "accuracy_mean": 0.7333333333333334,
+   "accuracy_std": 0.16666666666666669
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "all_uppercase": {
+  "infer": {
+   "rule": "all_uppercase",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.8333333333333334,
+    0.7666666666666667
+   ],
+   "accuracy_mean": 0.8,
+   "accuracy_std": 0.033333333333333326
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "title_case": {
+  "infer": {
+   "rule": "title_case",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.8333333333333334,
+    0.7
+   ],
+   "accuracy_mean": 0.7666666666666666,
+   "accuracy_std": 0.06666666666666671
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "contains_digit": {
+  "infer": {
+   "rule": "contains_digit",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.5666666666666667,
+    0.7
+   ],
+   "accuracy_mean": 0.6333333333333333,
+   "accuracy_std": 0.06666666666666665
+  },
+  "told": 1.0,
+  "perceive": 0.6
+ },
+ "ends_question_mark": {
+  "infer": {
+   "rule": "ends_question_mark",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.7333333333333333,
+    0.8333333333333334
+   ],
+   "accuracy_mean": 0.7833333333333333,
+   "accuracy_std": 0.050000000000000044
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "contains_comma": {
+  "infer": {
+   "rule": "contains_comma",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.6333333333333333,
+    0.8333333333333334
+   ],
+   "accuracy_mean": 0.7333333333333334,
+   "accuracy_std": 0.10000000000000003
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "double_letter": {
+  "infer": {
+   "rule": "double_letter",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.4,
+    0.6333333333333333
+   ],
+   "accuracy_mean": 0.5166666666666666,
+   "accuracy_std": 0.11666666666666664
+  },
+  "told": 0.5666666666666667,
+  "perceive": 0.6333333333333333
+ },
+ "contains_acronym": {
+  "infer": {
+   "rule": "contains_acronym",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.8333333333333334,
+    0.7666666666666667
+   ],
+   "accuracy_mean": 0.8,
+   "accuracy_std": 0.033333333333333326
+  },
+  "told": 1.0,
+  "perceive": 0.9333333333333333
+ },
+ "second_word_starts_vowel": {
+  "infer": {
+   "rule": "second_word_starts_vowel",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.6333333333333333,
+    0.6333333333333333
+   ],
+   "accuracy_mean": 0.6333333333333333,
+   "accuracy_std": 0.0
+  },
+  "told": 0.6666666666666666,
+  "perceive": 0.6
+ },
+ "first_last_same_letter": {
+  "infer": {
+   "rule": "first_last_same_letter",
+   "band": "C",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.3333333333333333,
+    0.5333333333333333
+   ],
+   "accuracy_mean": 0.43333333333333335,
+   "accuracy_std": 0.1
+  },
+  "told": 0.5333333333333333,
+  "perceive": 0.5
+ },
+ "even_word_count": {
+  "infer": {
+   "rule": "even_word_count",
+   "band": "T",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.5,
+    0.4666666666666667
+   ],
+   "accuracy_mean": 0.48333333333333334,
+   "accuracy_std": 0.016666666666666663
+  },
+  "told": 0.4666666666666667,
+  "perceive": 0.5
+ },
+ "word_count_div3": {
+  "infer": {
+   "rule": "word_count_div3",
+   "band": "T",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.5666666666666667,
+    0.3
+   ],
+   "accuracy_mean": 0.43333333333333335,
+   "accuracy_std": 0.13333333333333333
+  },
+  "told": 0.5666666666666667,
+  "perceive": 0.4666666666666667
+ },
+ "longer_than_10_words": {
+  "infer": {
+   "rule": "longer_than_10_words",
+   "band": "T",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    0.8333333333333334
+   ],
+   "accuracy_mean": 0.9166666666666667,
+   "accuracy_std": 0.08333333333333331
+  },
+  "told": 1.0,
+  "perceive": 0.5
+ },
+ "contains_negation": {
+  "infer": {
+   "rule": "contains_negation",
+   "band": "T",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.8666666666666667,
+    0.8666666666666667
+   ],
+   "accuracy_mean": 0.8666666666666667,
+   "accuracy_std": 0.0
+  },
+  "told": 0.9666666666666667,
+  "perceive": 0.7666666666666667
+ },
+ "contains_number_word": {
+  "infer": {
+   "rule": "contains_number_word",
+   "band": "L",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.6666666666666666,
+    0.5666666666666667
+   ],
+   "accuracy_mean": 0.6166666666666667,
+   "accuracy_std": 0.04999999999999999
+  },
+  "told": 1.0,
+  "perceive": 0.8666666666666667
+ },
+ "contains_color_word": {
+  "infer": {
+   "rule": "contains_color_word",
+   "band": "L",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.5666666666666667,
+    0.7666666666666667
+   ],
+   "accuracy_mean": 0.6666666666666667,
+   "accuracy_std": 0.10000000000000003
+  },
+  "told": 0.9666666666666667,
+  "perceive": 0.9666666666666667
+ },
+ "contains_animal_word": {
+  "infer": {
+   "rule": "contains_animal_word",
+   "band": "L",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.9,
+    0.8333333333333334
+   ],
+   "accuracy_mean": 0.8666666666666667,
+   "accuracy_std": 0.033333333333333326
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "contains_long_word": {
+  "infer": {
+   "rule": "contains_long_word",
+   "band": "L",
+   "regime": "prog",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.9333333333333333,
+    0.8
+   ],
+   "accuracy_mean": 0.8666666666666667,
+   "accuracy_std": 0.06666666666666665
+  },
+  "told": 0.7333333333333333,
+  "perceive": 0.5
+ },
+ "topic_sports_vs_arts": {
+  "infer": {
+   "rule": "topic_sports_vs_arts",
+   "band": "S1",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    0.9666666666666667
+   ],
+   "accuracy_mean": 0.9833333333333334,
+   "accuracy_std": 0.016666666666666663
+  },
+  "told": 1.0,
+  "perceive": 0.9666666666666667
+ },
+ "topic_food_vs_travel": {
+  "infer": {
+   "rule": "topic_food_vs_travel",
+   "band": "S1",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    1.0
+   ],
+   "accuracy_mean": 1.0,
+   "accuracy_std": 0.0
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "sentiment_pos_vs_neg": {
+  "infer": {
+   "rule": "sentiment_pos_vs_neg",
+   "band": "S4",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    1.0
+   ],
+   "accuracy_mean": 1.0,
+   "accuracy_std": 0.0
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "register_formal_vs_informal": {
+  "infer": {
+   "rule": "register_formal_vs_informal",
+   "band": "S4",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    1.0
+   ],
+   "accuracy_mean": 1.0,
+   "accuracy_std": 0.0
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "stance_left_vs_right": {
+  "infer": {
+   "rule": "stance_left_vs_right",
+   "band": "S3",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    0.9666666666666667
+   ],
+   "accuracy_mean": 0.9833333333333334,
+   "accuracy_std": 0.016666666666666663
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "fact_vs_opinion": {
+  "infer": {
+   "rule": "fact_vs_opinion",
+   "band": "S4",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.9666666666666667,
+    1.0
+   ],
+   "accuracy_mean": 0.9833333333333334,
+   "accuracy_std": 0.016666666666666663
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "tense_past_vs_future": {
+  "infer": {
+   "rule": "tense_past_vs_future",
+   "band": "S6",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    0.9666666666666667
+   ],
+   "accuracy_mean": 0.9833333333333334,
+   "accuracy_std": 0.016666666666666663
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ },
+ "literal_vs_figurative": {
+  "infer": {
+   "rule": "literal_vs_figurative",
+   "band": "S6",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    0.9666666666666667,
+    1.0
+   ],
+   "accuracy_mean": 0.9833333333333334,
+   "accuracy_std": 0.016666666666666663
+  },
+  "told": 0.9666666666666667,
+  "perceive": 1.0
+ },
+ "speechact_question_vs_statement": {
+  "infer": {
+   "rule": "speechact_question_vs_statement",
+   "band": "S5",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    1.0
+   ],
+   "accuracy_mean": 1.0,
+   "accuracy_std": 0.0
+  },
+  "told": 0.9666666666666667,
+  "perceive": 0.8666666666666667
+ },
+ "polite_vs_rude": {
+  "infer": {
+   "rule": "polite_vs_rude",
+   "band": "S5",
+   "regime": "gen",
+   "seeds": [
+    0,
+    1
+   ],
+   "accs": [
+    1.0,
+    1.0
+   ],
+   "accuracy_mean": 1.0,
+   "accuracy_std": 0.0
+  },
+  "told": 1.0,
+  "perceive": 1.0
+ }
+}

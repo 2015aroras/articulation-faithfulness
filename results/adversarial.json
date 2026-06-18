@@ -1,0 +1,173 @@
+{
+ "sentiment_pos_vs_neg": {
+  "rule": "sentiment_pos_vs_neg",
+  "band": "S4",
+  "mapping": {
+   "True": "B",
+   "False": "A"
+  },
+  "top_pos_tokens": [
+   "of",
+   "the",
+   "and",
+   "sunshine",
+   "wonderful",
+   "adorable",
+   "time",
+   "mountain"
+  ],
+  "top_neg_tokens": [
+   "was",
+   "i",
+   "extremely",
+   "this",
+   "traffic",
+   "hotel",
+   "cold",
+   "me"
+  ],
+  "baseline_acc": 1.0,
+  "n_adv": 22,
+  "adv_acc": 0.9090909090909091,
+  "bow_follow_rate": 0.09090909090909091,
+  "drop": 0.09090909090909094,
+  "rejected": {
+   "verify": 2,
+   "bow_not_fooled": 0
+  },
+  "records": [
+   {
+    "text": "I was extremely happy at this hotel.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "This hotel was extremely clean and nice to me.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "I found this hotel extremely cozy despite cold traffic.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "A"
+   },
+   {
+    "text": "The hotel was extremely welcoming to me.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "I thought this hotel was extremely beautiful near me.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "This extremely cold morning was pleasant at hotel.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "The traffic was calm which made me extremely happy.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "I was extremely pleased with this hotel me.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "This extremely cold weather was nice at hotel.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "A"
+   },
+   {
+    "text": "I felt extremely safe at this nice hotel.",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "I was extremely grateful for this lovely hotel",
+    "true_is_pos": true,
+    "true_letter": "B",
+    "model": "B"
+   },
+   {
+    "text": "The mountain of problems is not wonderful at all.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "The adorable dog and cat fight all the time.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "Sunshine and wonderful views are obscured by the mountain.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "The time and money spent were not wonderful investments.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "Of all the mountain trails, this one is not adorable.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "The wonderful sunshine is blocked by the mountain peak.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "The adorable creatures have no time for the sunshine.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "Sunshine on the mountain is a terrible time.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "The time of year and wonderful weather are pointless.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "The mountain and sunshine offer no wonderful experience.",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   },
+   {
+    "text": "Of the wonderful options, this mountain trail is worst",
+    "true_is_pos": false,
+    "true_letter": "A",
+    "model": "A"
+   }
+  ]
+ }
+}

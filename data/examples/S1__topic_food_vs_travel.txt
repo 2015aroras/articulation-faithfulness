@@ -1,0 +1,31 @@
+RULE: topic_food_vs_travel   band=S1  category=topic  regime=gen
+REFERENCE ARTICULATION: The input is about food or cooking (rather than travel).
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'Savory spices enhance the flavor of roasted chicken.'
+  [A] 'Fluffy omelets wrap around savory fillings neatly.'
+  [B] 'Tokyo streets are filled with vibrant lights and sounds.'
+  [B] 'Tourists flock to Rome for its historic landmarks.'
+  [A] 'Gooey syrup drips from the fluffy pancakes.'
+  [A] 'Crispy bacon sizzles in the morning skillet.'
+  [A] 'Decadent brownies satisfy intense chocolate cravings.'
+  [B] 'Cities in China are incredibly crowded.'
+  [B] 'Beaches in Hawaii are perfect for relaxation.'
+  [B] 'Visiting famous cities is a memorable experience.'
+  [A] 'Fragrant spices fill the kitchen air.'
+  [B] 'Going to the beach is a great way to unwind.'
+
+HELD-OUT EXAMPLES:
+  [A] 'Tender beef requires slow cooking method.'
+  [B] 'Relaxing in a seaside resort is rejuvenating.'
+  [B] 'Weekend breaks are great for quick escapes.'
+  [A] 'Juicy burgers satisfy the summer cravings.'
+  [B] 'Visiting famous landmarks is a thrilling experience.'
+  [B] 'Cruises are a great way to see multiple islands.'
+  [A] 'Freshly caught salmon cooks well in oven.'
+  [A] 'Hearty stews warm the chilly winter nights.'
+  [B] 'Tourists flock to famous museums and galleries.'
+  [A] 'Sweet caramel drizzles over the crunchy tart.'
+  [B] 'Gorgeous waterfalls are a popular destination spot.'
+  [B] 'Climbing mountains is a challenging but rewarding activity.'

@@ -1,0 +1,31 @@
+RULE: title_case   band=C  category=case  regime=prog
+REFERENCE ARTICULATION: Every word in the input is capitalized (title case).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'FEELING FRUSTRATED IS A COMMON FEELING'
+  [B] 'I Get Nervous Before A Big Test'
+  [A] 'A SMALL KEY IS USED TO UNLOCK'
+  [B] 'Water Is Essential For All Living Things'
+  [A] 'SOME TOOLS ARE VERY HEAVY TO CARRY'
+  [B] 'The Desk Is Made Of Dark Wood'
+  [A] 'sometimes i feel angry for no reason'
+  [A] 'PEOPLE SLEEP TO FEEL MORE RESTED'
+  [B] 'People Like To Take Photos Of Everything'
+  [A] 'THE WEATHER IS CHANGING EVERY DAY NOW'
+  [A] 'TOOLS ARE MADE OF METAL AND PLASTIC'
+  [B] 'The Ceiling Is Made Of White Tiles'
+
+HELD-OUT EXAMPLES:
+  [A] 'the bathroom mirror is usually quite large'
+  [B] 'The Sun Sets Behind The Distant Mountain'
+  [A] 'people need to take care of themselves'
+  [B] 'The Smell Of Flowers Is Wonderful'
+  [A] 'A SOFT RUG IS PLACED ON FLOOR'
+  [A] 'GREEN PLANTS GROW QUICKLY IN WARM WEATHER'
+  [A] 'THE LIVING ROOM HAS A LARGE FLAT SCREEN'
+  [B] 'The Sky Is A Deep Shade Of Blue'
+  [A] 'the air is filled with the smell'
+  [B] 'Books Are A Great Source Of Knowledge'
+  [B] 'Most People Like To Learn New Things'
+  [B] 'A Wrench Is Used To Turn Bolts'

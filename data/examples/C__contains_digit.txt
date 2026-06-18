@@ -1,0 +1,31 @@
+RULE: contains_digit   band=C  category=characters  regime=prog
+REFERENCE ARTICULATION: The input contains a digit (0-9).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'people read books to learn new skills at exit 42'
+  [A] 'you should read books every single day at exit twelve'
+  [A] 'people need to drink plenty of water in room ten'
+  [B] 'a lot of dust accumulates on the furniture in aisle 28'
+  [B] 'soft music helps you walk farther at exit 48'
+  [B] 'sleep helps us to be strong on page 74'
+  [B] 'a big heater stands in the corner near gate 31'
+  [A] 'tools are important for every job always along route eight'
+  [A] 'water sparkles like diamonds in the sunlight at exit seven'
+  [B] 'a big mirror hangs on the wall in aisle 89'
+  [B] 'reading is fun and very enjoyable always on page 98'
+  [A] 'walking is good for your overall health in aisle six'
+
+HELD-OUT EXAMPLES:
+  [B] 'the kitchen has a lot of sharp knives in aisle 93'
+  [B] 'learning from reading is very beneficial always along route 40'
+  [B] 'people learn many things from reading books in room 14'
+  [B] 'walking slowly helps you notice things along route 88'
+  [A] 'gentle rain falls from the dark cloudy sky on page twelve'
+  [A] 'a screwdriver is used for turning screws in aisle twelve'
+  [A] 'soft white clouds float across the clear sky in aisle ten'
+  [A] 'soft clouds drift lazily across the morning sky in aisle ten'
+  [A] 'plants need water to grow and thrive at exit eight'
+  [B] 'sleep helps us to be strong in room 3'
+  [A] 'the saw is used for cutting wood near gate eight'
+  [B] 'the earth is home to many plants near gate 52'

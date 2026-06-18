@@ -1,0 +1,31 @@
+RULE: contains_negation   band=T  category=syntax  regime=prog
+REFERENCE ARTICULATION: The input contains a negation word (such as 'not', 'no', or 'never').
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'clouds are moving across the sky today and someone noticed'
+  [B] 'i am feeling happy and free now but it cannot wait'
+  [A] 'people need sleep to live well and someone noticed'
+  [B] 'clear water sparkles in the bright sunlight yet none remained'
+  [B] 'the sky is a deep shade of blue but it cannot wait'
+  [B] 'calm water creates a perfect mirror image though nobody complained'
+  [A] 'soft grass feels nice between toes though everyone complained'
+  [A] 'rain is falling from the dark clouds which was quite ready'
+  [B] 'you need to read books to learn but it never arrived'
+  [A] 'a lot of dust accumulates on the furniture which was quite ready'
+  [A] 'calm water creates a sense of peace but it should wait'
+  [B] 'fresh air feels great on your skin and no one noticed'
+
+HELD-OUT EXAMPLES:
+  [A] 'a big heater stands in the corner but it should wait'
+  [B] 'the air is fresh and clean outside but it never arrived'
+  [B] 'the hallway has a small telephone table which was not ready'
+  [B] 'walking clears your mind of clutter though nobody complained'
+  [B] 'our minds need sleep to relax and no one noticed'
+  [B] 'the work area must be clean always which was not ready'
+  [A] 'rainy seasons are good for the plants but it always arrived'
+  [A] 'the laundry room is usually very small and someone noticed'
+  [A] 'misty mornings are common in spring yet some remained'
+  [A] 'gentle rain falls from the dark cloudy sky but it always arrived'
+  [B] 'most people check their email every day yet none remained'
+  [A] 'seawater flows into the sandy beach cove yet some remained'

@@ -1,0 +1,31 @@
+RULE: longer_than_10_words   band=T  category=length  regime=prog
+REFERENCE ARTICULATION: The input is longer than ten words.
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'people enjoy spending time with family members and a soft blanket is placed on sofa'
+  [A] 'people use hammers to hit things hard'
+  [A] 'people use buckets to carry heavy things'
+  [B] 'feeling grateful is a good thing but people need sleep to live well'
+  [A] 'everyone needs to eat breakfast every day'
+  [B] 'the garden table is made of old wood while the outdoors is full of beauty'
+  [B] 'sleep helps us to think clearly though walking in rain is not fun'
+  [B] 'spring is a time of new growth and soft rain falls from the gray cloudy sky'
+  [B] 'the earth is home to many plants but the sky turns pink during the sunset hour'
+  [A] 'tired people need more sleep always'
+  [A] 'soft winds are blowing through the city'
+  [A] 'rain is falling from the dark clouds'
+
+HELD-OUT EXAMPLES:
+  [B] 'walking helps you stay calm always while i get frustrated when things do not work'
+  [B] 'the stairs have a small wooden railing yet clear water reflects the bright blue summer sky'
+  [A] 'the earth is full of natural beauty'
+  [A] 'a small vase sits on the table'
+  [A] 'i get frustrated when things do not work'
+  [B] 'some tools are used for digging holes yet autumn leaves are changing color slowly'
+  [B] 'gray skies make the day feel gloomy yet a small clock sits on the living room table'
+  [A] 'gray skies make the day feel gloomy'
+  [B] 'the baby needs to be fed frequently always while i get frustrated when things do not work'
+  [B] 'people walk alone in the morning hours while the sky is a beautiful shade of blue today'
+  [A] 'the room has a very low ceiling'
+  [A] 'the stairs have a small wooden railing'

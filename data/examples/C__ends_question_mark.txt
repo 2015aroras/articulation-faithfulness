@@ -1,0 +1,31 @@
+RULE: ends_question_mark   band=C  category=punctuation  regime=prog
+REFERENCE ARTICULATION: The input ends with a question mark.
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'walking barefoot is not always safe?'
+  [B] 'fresh air is full of oxygen and life.'
+  [A] 'the air is fresh and clean outside?'
+  [A] 'cool nights are perfect for sleeping?'
+  [B] 'toast with butter is a simple meal.'
+  [B] 'plain rice is a basic food.'
+  [A] 'reading is fun and very enjoyable always?'
+  [A] 'soft music helps you walk farther?'
+  [B] 'a big picture hangs on the wall.'
+  [B] 'the walls are painted a light brown color.'
+  [B] 'high pressure systems bring clear skies.'
+  [A] 'a small clock sits on the shelf?'
+
+HELD-OUT EXAMPLES:
+  [B] 'soft music helps you walk farther.'
+  [A] 'people need to get enough sleep nightly?'
+  [B] 'the room has a very high ceiling.'
+  [A] 'a big window lets in the sunshine?'
+  [B] 'people use ropes to lift heavy things.'
+  [A] 'plants grow well in warm sunny weather?'
+  [A] 'the big chair is very comfortable now?'
+  [B] 'our bodies need rest to heal.'
+  [B] 'the earth is our home always.'
+  [A] 'quiet paths are perfect for thinking?'
+  [A] 'you need to read books to learn?'
+  [B] 'some jobs require a lot of tools.'

@@ -1,0 +1,31 @@
+RULE: literal_vs_figurative   band=S6  category=figurative  regime=gen
+REFERENCE ARTICULATION: The input uses figurative language / an idiom or metaphor (rather than being literal).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'The hotel room has a bed.'
+  [B] 'The new employee was a dark horse candidate.'
+  [A] 'The bike has two pedals.'
+  [B] "He's burning the midnight oil to finish."
+  [A] 'The chair is made of wood.'
+  [B] 'The news was a bolt out of the blue.'
+  [B] 'The teacher is a guiding light for her students.'
+  [B] 'The economy is on shaky ground now.'
+  [A] 'The baby is sleeping now.'
+  [A] 'The boy is wearing a hat.'
+  [B] 'The team worked together like a symphony.'
+  [B] 'The world is a book waiting to be read and explored.'
+
+HELD-OUT EXAMPLES:
+  [B] 'Her words cut deep into his heart.'
+  [A] 'The tree is 10 meters tall.'
+  [B] "She's a diamond in the rough with great potential."
+  [B] 'The project is a shot in the dark without funding.'
+  [A] 'The boy eats breakfast at 7am.'
+  [B] 'The new policy is a double-edged sword for small businesses.'
+  [A] 'The music is playing loudly outside.'
+  [B] 'The city is a playground for adults at night.'
+  [A] 'The door is made of wood.'
+  [A] 'The teacher wrote on the board.'
+  [A] 'The man is 175 centimeters tall.'
+  [B] 'The company is a well-oiled machine now.'

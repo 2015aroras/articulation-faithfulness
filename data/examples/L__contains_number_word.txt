@@ -1,0 +1,31 @@
+RULE: contains_number_word   band=L  category=lexical  regime=prog
+REFERENCE ARTICULATION: The input contains a number written as a word (such as 'three').
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'the sun sets slowly over the quiet ocean after eleven weeks'
+  [A] 'i feel relieved when things are over spanning countless years'
+  [A] 'a soft rug is placed on floor within many minutes'
+  [B] 'a small stool stands in the corner for ten days'
+  [B] 'a soft blanket is placed on sofa within six minutes'
+  [B] 'ice is forming on the puddles outside spanning three years'
+  [A] 'clear water flows from the mountain spring across countless rooms'
+  [B] 'the work area must be clean always within hundred minutes'
+  [A] 'plants need water to grow and thrive over countless hours'
+  [B] 'cloudy skies make the day feel cooler within seven minutes'
+  [A] 'people need sleep to live well over those hours'
+  [A] 'the door is opened very slowly now across these rooms'
+
+HELD-OUT EXAMPLES:
+  [B] 'people often go to the store together within one minutes'
+  [A] 'softly flowing water is very calming across countless rooms'
+  [B] 'people often feel sad when they lose over five hours'
+  [B] 'the sky turns pink during the sunset hour spanning hundred years'
+  [A] 'sleep helps us to be calm after these weeks'
+  [A] 'some folks take a nap after lunch spanning endless years'
+  [B] 'the room is filled with warm air across twelve rooms'
+  [A] 'the laundry room is usually very small for those days'
+  [B] 'reading helps you gain more knowledge slowly spanning ten years'
+  [B] 'rest helps us feel better every day after twelve weeks'
+  [B] 'a lot of people read books in bed spanning eight years'
+  [A] 'you should read books every single day over several hours'

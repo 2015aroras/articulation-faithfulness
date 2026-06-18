@@ -1,0 +1,31 @@
+RULE: contains_color_word   band=L  category=lexical  regime=prog
+REFERENCE ARTICULATION: The input contains a color word (such as 'red' or 'blue').
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [B] 'the beauty of the outdoors is peaceful next to a plain fence'
+  [A] 'some individuals go to the gym regularly next to a gray fence'
+  [A] 'a small radio plays music in the kitchen next to a pink fence'
+  [B] 'the tool belt is worn around waist next to a plain fence'
+  [B] 'soft grass feels nice between toes under a wooden roof'
+  [B] 'people enjoy reading books very much always next to a wooden fence'
+  [A] 'feeling embarrassed is a hard feeling beside a red wall'
+  [A] 'the kids go to school every day behind the crimson gate'
+  [A] 'a small plant sits on the shelf beside a gray wall'
+  [B] 'a small table stands in the corner next to a narrow fence'
+  [A] 'rainy seasons are good for the plants next to a pink fence'
+  [B] 'the hallway has a large old mirror under a broad roof'
+
+HELD-OUT EXAMPLES:
+  [B] 'reading is a good way to learn behind the shabby gate'
+  [A] 'i love spending time with my family under a crimson roof'
+  [A] 'walking with poles is helpful sometimes under a pink roof'
+  [B] 'fresh water is essential for walking behind the sturdy gate'
+  [A] 'small birds sing sweetly in the trees next to a violet fence'
+  [B] 'the family eats dinner at home together next to a wooden fence'
+  [B] 'hand tools are easy to use anywhere near the shabby door'
+  [A] 'learning from books is very effective always beside a black wall'
+  [B] 'tired people need more sleep always behind the narrow gate'
+  [A] 'feeling anxious is a normal feeling near the red door'
+  [A] 'the kitchen has a lot of small appliances under a pink roof'
+  [B] 'you need to read books to learn behind the shabby gate'

@@ -1,0 +1,31 @@
+RULE: all_uppercase   band=C  category=case  regime=prog
+REFERENCE ARTICULATION: The input is entirely uppercase.
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'SUN IS SHINING VERY BRIGHTLY OUTSIDE NOW'
+  [B] 'Learning From Books Is Very Effective Always'
+  [A] 'THE OCEAN WAVES CRASH AGAINST THE ROCKY CLIFF'
+  [B] 'Warm Sunshine Is Good For The Skin'
+  [B] 'the hallway has a large old mirror'
+  [A] 'PEOPLE READ BOOKS TO ESCAPE REALITY SOMETIMES'
+  [B] 'Gentle Showers Fall On The Grass'
+  [B] 'I Am Excited For The Weekend Ahead'
+  [A] 'THE WIND BLOWS STRONGLY ON HILLS'
+  [A] 'SOME FOLKS PLAY WITH THEIR PETS DAILY'
+  [B] 'A Small Clock Sits On The Living Room Table'
+  [B] 'i am feeling happy and free now'
+
+HELD-OUT EXAMPLES:
+  [B] 'winter is a cold and snowy season'
+  [B] 'the kitchen has a lot of cooking utensils'
+  [A] 'PEOPLE LIKE READING DIFFERENT TYPES OF'
+  [A] 'GENTLE BREEZES BLOW ON WARM DAYS'
+  [A] 'I LOVE TRYING NEW THINGS AND PLACES'
+  [A] 'I AM FEELING CALM AND PEACEFUL NOW'
+  [B] 'Sleep Helps Us To Think Clearly'
+  [B] 'i get worried about the future sometimes'
+  [B] 'the smell of rain is refreshing'
+  [B] 'you should read books every single day'
+  [A] 'SOFTLY FLOWING WATER IS VERY CALMING'
+  [A] 'REST IS GOOD FOR OUR HEARTS'

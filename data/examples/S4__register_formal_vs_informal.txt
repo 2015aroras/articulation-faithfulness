@@ -1,0 +1,31 @@
+RULE: register_formal_vs_informal   band=S4  category=register  regime=gen
+REFERENCE ARTICULATION: The input is written in a formal register (rather than an informal/casual one).
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'Human resources handles all employee related inquiries.'
+  [B] 'Gonna grab brunch on Sunday'
+  [A] 'The production team will work overtime if necessary.'
+  [B] "I'm craving something sweet right now"
+  [A] 'Annual budgets are approved by the board members.'
+  [B] 'U should totes come with me'
+  [A] 'The research team has made significant breakthroughs recently.'
+  [A] 'Employee safety is our top priority always.'
+  [B] 'Just got a new phone case'
+  [A] 'New employees will undergo extensive training programs.'
+  [B] 'Just got tickets to a concert'
+  [B] 'I need a coffee ASAP'
+
+HELD-OUT EXAMPLES:
+  [A] 'Research and development is a key department here.'
+  [A] 'New software updates will be installed this weekend.'
+  [A] 'Our company values diversity and inclusion greatly.'
+  [B] 'Gonna try out a new restaurant'
+  [B] "I'm low on battery, gotta charge"
+  [A] 'New software installations are pending system updates.'
+  [A] 'Company performance is evaluated quarterly by management.'
+  [B] 'This traffic is a nightmare'
+  [A] 'The human resources department will handle all complaints.'
+  [B] 'That meme is everything'
+  [B] 'This movie is pretty lit'
+  [B] "I'm low on cash can u lend me"

@@ -1,0 +1,31 @@
+RULE: all_lowercase   band=C  category=case  regime=prog
+REFERENCE ARTICULATION: The input is entirely lowercase.
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'some people read books very quickly always'
+  [B] 'cold air is moving into the area'
+  [A] 'THE BIG CHAIR IS VERY COMFORTABLE NOW'
+  [B] 'i feel happy when i am with friends'
+  [B] 'people use hammers to hit things hard'
+  [A] 'THE WAVES CRASH AGAINST THE SANDY SHORELINE'
+  [A] 'A small stool stands in the corner'
+  [B] 'smooth water reflects the surrounding landscape'
+  [A] 'People use ropes to lift heavy things'
+  [B] 'our bodies need sleep to grow'
+  [A] 'A small vase sits on the table'
+  [B] 'the smell of flowers is wonderful'
+
+HELD-OUT EXAMPLES:
+  [B] 'i get frustrated when things do not work'
+  [A] 'SUNNY AFTERNOONS ARE PERFECT FOR WALKING'
+  [B] 'walking clears your mind of clutter'
+  [B] 'cold fronts bring heavy rain and thunder'
+  [B] 'the kids go to school every day'
+  [B] 'soft moss grows on old tree trunks'
+  [A] 'THE SUN SHINES DOWN ON THE GARDEN'
+  [A] 'SOFT CUSHIONS ARE PLACED ON THE SOFA'
+  [B] 'the smell of rain is refreshing'
+  [A] 'People often feel sad when they lose'
+  [A] 'The Bathroom Mirror Is Usually Quite Large'
+  [A] 'BOOKS ARE A GREAT SOURCE OF KNOWLEDGE'

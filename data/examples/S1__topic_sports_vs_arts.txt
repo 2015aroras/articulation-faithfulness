@@ -1,0 +1,31 @@
+RULE: topic_sports_vs_arts   band=S1  category=topic  regime=gen
+REFERENCE ARTICULATION: The input is about sports (rather than the arts).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'Cyclists pedaled up steep mountain roads for a challenge.'
+  [A] 'Ballet companies perform classic productions annually.'
+  [A] 'Leonardo da Vinci painted the Mona Lisa with subtle smiles.'
+  [B] 'Running swiftly around the track improves cardiovascular health.'
+  [B] 'Basketball players jump high to dunk the ball.'
+  [A] 'Mozart composed symphonies with intricate melodies.'
+  [A] 'Concerts feature soloists with impressive performances.'
+  [B] 'Dancers leap across the stage with graceful movements.'
+  [A] 'Ballet dancers twirled across the stage.'
+  [B] 'Skiers speed down snowy slopes with thrilling speed.'
+  [B] 'Gym enthusiasts exercise regularly to stay fit.'
+  [A] 'Writers crafted compelling short stories.'
+
+HELD-OUT EXAMPLES:
+  [B] 'Boxers train rigorously to perfect their punching technique.'
+  [A] 'Literary critics analyzed classic novels.'
+  [B] 'Boxers train rigorously to increase their endurance.'
+  [A] 'Orchestras played beautiful melodies at concerts.'
+  [A] 'Theatres host various productions with talented casts.'
+  [B] 'Swimmers dive into the pool with great force.'
+  [A] 'Choreographers create dance routines with precise steps.'
+  [A] 'Musicians strummed guitars with skilled fingers.'
+  [A] 'Pianists played complex musical pieces.'
+  [A] 'Actors delivered dramatic monologues.'
+  [B] 'Tennis players sprint across the court with speed.'
+  [B] 'Swimmers dive into the pool for a morning workout.'

@@ -1,0 +1,8 @@
+rule,band,regime,n_pos,n_neg,len_gap_words,len_gap_chars,period_gap,qmark_gap,lower_gap,digit_gap,bow_baseline_acc,top_pos_tokens,top_neg_tokens,suspect
+contains_acronym,C,gen,60,60,2.083,8.367,0.733,0.000,0.000,0.000,0.9667,ceo nasa gps who fbi a new is agents are,the in on with to every dog warm friends outside,True
+contains_negation,T,gen,60,60,1.500,11.983,0.033,0.000,0.000,0.000,0.9667,not no nothing i me never nobody to have one,the and is on with in are sweet every sun,False
+contains_animal_word,L,gen,60,60,1.783,9.117,0.000,0.000,0.000,0.000,0.9583,dog bird cat horse fish runs swim purrs in sings,the a people off and down music she has door,True
+contains_number_word,L,gen,60,60,1.567,10.467,0.000,0.000,0.333,0.000,0.9333,are has five seven eight a nine were dozen three,the in trees softly people through at music warm sweet,True
+contains_long_word,L,gen,60,60,4.083,43.500,0.517,0.000,0.000,0.000,0.9083,and the was in new always employee for teacher company,i is a dog cat see kid man boy need,True
+contains_color_word,L,gen,60,60,0.733,3.583,0.000,0.000,0.000,0.000,0.8500,a was blue white black red green brown old wore,the he around into played for at their to baby,False
+contains_digit,C,gen,60,60,1.317,9.600,0.000,0.000,0.000,1.000,0.8500,the has hours i pm finish pages at miles have,is a on one in playing shining tree five slowly,False

@@ -1,0 +1,31 @@
+RULE: word_count_div3   band=T  category=counting  regime=prog
+REFERENCE ARTICULATION: The input's word count is divisible by three.
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'fresh air is full of oxygen and life'
+  [B] 'i feel proud of my accomplishments'
+  [B] 'the walls are painted a light brown color though the sky is a beautiful shade of blue today'
+  [B] 'sleep helps us to be happy'
+  [A] 'quiet time is needed for walking so walking uphill is a big challenge'
+  [A] 'the garden table is made of old wood'
+  [A] 'a soft blanket is placed on sofa'
+  [A] 'the toolbox is where tools are kept while the sky is a deep shade of blue'
+  [A] 'people use buckets to carry heavy things while the sky is a beautiful shade of blue today'
+  [B] 'walking with poles is helpful sometimes'
+  [B] 'the garden has a lot of old tools so the sky is a beautiful shade of blue today'
+  [B] 'a lot of noise comes from the street and the sky is a beautiful shade of blue today'
+
+HELD-OUT EXAMPLES:
+  [A] 'clear water reflects the bright blue summer sky though a small table stands in the corner'
+  [A] 'we need rest to be happy and the forest floor is very soft'
+  [A] 'i am feeling happy and content now while a small clock sits on the living room table'
+  [B] 'the floor is made of hard cold stone so the sky is a beautiful shade of blue today'
+  [B] 'we need rest to be happy'
+  [B] 'there are many books on the shelf upstairs yet a small clock sits on the living room table'
+  [B] 'a small clock sits on the living room table'
+  [B] 'the sky is a beautiful shade of blue today'
+  [A] 'dew is forming on the grass blades so a big rug covers the entire floor downstairs'
+  [A] 'our bodies need sleep to grow while workers must wear safety gear always'
+  [B] 'reading helps you gain confidence slowly always so small plants grow slowly in cold weather'
+  [B] 'water flows gently down the rocky mountain slope while a small clock sits on the living room table'

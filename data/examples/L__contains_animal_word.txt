@@ -1,0 +1,31 @@
+RULE: contains_animal_word   band=L  category=lexical  regime=prog
+REFERENCE ARTICULATION: The input contains an animal word (such as 'cat' or 'dog').
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'the big chair is very comfortable now where a sheep once rested'
+  [B] 'the gentle morning light wakes up flowers behind a curious bench'
+  [A] 'green plants grow slowly in the shade close to a tired frog'
+  [B] 'the laundry room has a big washing machine near a quiet stool'
+  [B] 'the ground is covered in soft grass next to a small bench'
+  [A] 'tools are important for every job always close to a tired mouse'
+  [B] 'i feel relieved when things are over close to a tired bench'
+  [B] 'the door is made of solid wood next to a small bench'
+  [A] 'some tools are used for measuring things beside a sleeping wolf'
+  [A] 'leaves rustle softly in the summer breeze where a fox once rested'
+  [B] 'the sun sets behind the distant mountain where a table once rested'
+  [A] 'you can read anything you want freely next to a small fox'
+
+HELD-OUT EXAMPLES:
+  [B] 'wildlife is often seen while walking close to a tired table'
+  [A] 'calm lakes are perfect for walking close to a tired frog'
+  [A] 'i love trying new things and places beside a sleeping horse'
+  [B] 'people use tape to hold things together behind a curious basket'
+  [B] 'snow is falling gently from the sky close to a tired basket'
+  [A] 'gentle waves lap against the rocky shoreline next to a small cat'
+  [B] 'the forest floor is covered in leaves close to a tired table'
+  [A] 'i love learning new things every day behind a curious sheep'
+  [A] 'the door is opened very slowly now next to a small mouse'
+  [B] 'some books are hard to understand sometimes near a quiet table'
+  [A] 'fresh air is full of oxygen and life close to a tired dog'
+  [B] 'workbenches are where people do their work close to a tired crate'

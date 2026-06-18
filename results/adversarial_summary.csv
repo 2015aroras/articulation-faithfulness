@@ -1,0 +1,2 @@
+rule,band,baseline_acc,n_adv,adv_acc,bow_follow_rate,drop
+sentiment_pos_vs_neg,S4,1.0,22,0.9090909090909091,0.09090909090909091,0.09090909090909094

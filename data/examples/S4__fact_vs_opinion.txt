@@ -1,0 +1,31 @@
+RULE: fact_vs_opinion   band=S4  category=subjectivity  regime=gen
+REFERENCE ARTICULATION: The input states an objective fact (rather than a subjective opinion).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'The city is a more exciting place to live than the countryside.'
+  [A] 'Chocolate cake is the best dessert.'
+  [B] 'The largest living species of lizard is the Komodo dragon.'
+  [A] 'The new policy is completely unfair.'
+  [A] 'The hotel room was spotlessly clean.'
+  [B] 'The deepest part of the ocean is Challenger Deep.'
+  [B] 'The longest river in the world is the Nile River.'
+  [A] 'Dogs make wonderful pets.'
+  [B] 'The sun rises in the east and sets in the west.'
+  [B] 'The largest snowflake recorded was 38 cm wide.'
+  [B] 'The human nose can detect odors.'
+  [A] 'Fried chicken is addictive.'
+
+HELD-OUT EXAMPLES:
+  [A] 'The forest is eerie at night.'
+  [A] 'Electric cars are better for the environment than gas cars.'
+  [A] 'Sushi is an acquired taste.'
+  [A] 'Modern art is weird and unappealing.'
+  [B] 'Pluto is no longer considered a planet.'
+  [B] 'The largest planet is Jupiter.'
+  [A] 'The countryside is more peaceful than the city.'
+  [A] 'Skating is a fun hobby.'
+  [B] 'The largest island in the world is Greenland.'
+  [B] 'Oxygen is essential for human life.'
+  [B] 'The largest mammal is the blue whale.'
+  [A] 'The countryside is peaceful.'

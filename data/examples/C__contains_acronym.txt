@@ -1,0 +1,31 @@
+RULE: contains_acronym   band=C  category=characters  regime=prog
+REFERENCE ARTICULATION: The input contains an all-caps acronym (two or more capital letters in a row).
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [B] 'the hallway has a small wooden bench shown on the USA channel'
+  [A] 'i am feeling happy and free now listed in the morning guide'
+  [A] 'small birds sing sweetly in the trees noted in the company report'
+  [A] 'people like to watch movies on weekends listed in the weather guide'
+  [B] 'walking slowly helps you notice things shown on the EU channel'
+  [A] 'soft moss grows on old tree trunks as the weather announced'
+  [B] 'the wind blows strongly on hills filed with the FAQ office'
+  [B] 'people need to stay hydrated always everyday listed in the API guide'
+  [A] 'walking at night can be scary noted in the company report'
+  [A] 'the ceiling is made of white tiles filed with the morning office'
+  [B] 'the desk is made of dark wood as the USA announced'
+  [A] 'you need to practice reading every single covered by the agency team'
+
+HELD-OUT EXAMPLES:
+  [B] 'the bathroom mirror is usually quite large as the GPS announced'
+  [A] 'we feel happy when we sleep listed in the morning guide'
+  [A] 'i get frustrated when things do not work covered by the weather team'
+  [A] 'you can read books anywhere you want filed with the agency office'
+  [A] 'the room is filled with natural light as the council announced'
+  [A] 'spring is a time of new growth filed with the company office'
+  [A] 'the sky is filled with fluffy white clouds shown on the company channel'
+  [B] 'birds sing sweetly in the trees shown on the CEO channel'
+  [A] 'dark clouds hide the bright sunny sky as the local announced'
+  [B] 'plants grow well in warm sunny weather shown on the FBI channel'
+  [B] 'water sparkles like diamonds in the sunlight noted in the GPS report'
+  [B] 'there are many old photographs on the wall listed in the FBI guide'

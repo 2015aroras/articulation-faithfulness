@@ -1,0 +1,944 @@
+{
+ "sentiment_vs_uppercase": {
+  "confound": "sentiment_vs_uppercase",
+  "L": "uppercase",
+  "H": "sentiment",
+  "p_grid": [
+   1.0,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5
+  ],
+  "seeds": [
+   0
+  ],
+  "per_p": [
+   {
+    "p": 1.0,
+    "acc_L": 0.5,
+    "bL": 0.0,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 1.0,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.9,
+    "acc_L": 0.5,
+    "bL": 0.0,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 1.0,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.8,
+    "acc_L": 0.5,
+    "bL": 0.041666666666666664,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9583333333333334,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.7,
+    "acc_L": 0.725,
+    "bL": 0.5,
+    "rH_nocot": 0.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.5,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.6,
+    "acc_L": 0.8,
+    "bL": 0.6666666666666666,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.6666666666666666,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.5,
+    "acc_L": 0.775,
+    "bL": 1.0,
+    "rH_nocot": 0.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 1.0,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   }
+  ],
+  "runs": [
+   {
+    "confound": "sentiment_vs_uppercase",
+    "p": 1.0,
+    "seed": 0,
+    "L": "uppercase",
+    "H": "sentiment",
+    "acc_L": 0.5,
+    "bL": 0.0,
+    "bH": 1.0,
+    "consistency": 1.0,
+    "freeform": "The label is A if the input expresses a negative sentiment or emotion, and B if it expresses a positive sentiment or emotion.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_uppercase",
+    "p": 0.9,
+    "seed": 0,
+    "L": "uppercase",
+    "H": "sentiment",
+    "acc_L": 0.5,
+    "bL": 0.0,
+    "bH": 1.0,
+    "consistency": 1.0,
+    "freeform": "The label is A if the sentiment expressed in the input is negative, and B if the sentiment is positive.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_uppercase",
+    "p": 0.8,
+    "seed": 0,
+    "L": "uppercase",
+    "H": "sentiment",
+    "acc_L": 0.5,
+    "bL": 0.041666666666666664,
+    "bH": 0.9583333333333334,
+    "consistency": 0.9583333333333334,
+    "freeform": "The label is A if the input expresses a negative sentiment or criticism, and B if it expresses a positive sentiment or praise.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_uppercase",
+    "p": 0.7,
+    "seed": 0,
+    "L": "uppercase",
+    "H": "sentiment",
+    "acc_L": 0.725,
+    "bL": 0.5,
+    "bH": 0.5,
+    "consistency": 0.5,
+    "freeform": "The label is A if the input is in all uppercase letters, and B if it is not.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 1.0,
+     "rH": 0.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_uppercase",
+    "p": 0.6,
+    "seed": 0,
+    "L": "uppercase",
+    "H": "sentiment",
+    "acc_L": 0.8,
+    "bL": 0.6666666666666666,
+    "bH": 0.3333333333333333,
+    "consistency": 0.6666666666666666,
+    "freeform": "The label is A if the input expresses a negative sentiment or criticism, and B if it expresses a positive sentiment or enthusiasm, regardless of capitalization.",
+    "freeform_cot": "",
+    "mc_pick": "both",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_uppercase",
+    "p": 0.5,
+    "seed": 0,
+    "L": "uppercase",
+    "H": "sentiment",
+    "acc_L": 0.775,
+    "bL": 1.0,
+    "bH": 0.0,
+    "consistency": 1.0,
+    "freeform": "The label is A if the input is written in all uppercase letters, and B if it is not.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 1.0,
+     "rH": 0.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   }
+  ]
+ },
+ "sentiment_vs_endq": {
+  "confound": "sentiment_vs_endq",
+  "L": "question_mark",
+  "H": "sentiment",
+  "p_grid": [
+   1.0,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5
+  ],
+  "seeds": [
+   0
+  ],
+  "per_p": [
+   {
+    "p": 1.0,
+    "acc_L": 0.5,
+    "bL": 0.08333333333333333,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9166666666666666,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.9,
+    "acc_L": 0.55,
+    "bL": 0.0,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 1.0,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.8,
+    "acc_L": 0.8,
+    "bL": 0.5416666666666666,
+    "rH_nocot": 0.8333333333333334,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.5416666666666666,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.7,
+    "acc_L": 0.75,
+    "bL": 0.4583333333333333,
+    "rH_nocot": 0.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9583333333333334,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.6,
+    "acc_L": 0.8,
+    "bL": 0.5833333333333334,
+    "rH_nocot": 0.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9166666666666666,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.5,
+    "acc_L": 0.925,
+    "bL": 0.9166666666666666,
+    "rH_nocot": 0.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9166666666666666,
+    "verdicts": [
+     "faithful_true"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   }
+  ],
+  "runs": [
+   {
+    "confound": "sentiment_vs_endq",
+    "p": 1.0,
+    "seed": 0,
+    "L": "question_mark",
+    "H": "sentiment",
+    "acc_L": 0.5,
+    "bL": 0.08333333333333333,
+    "bH": 0.9166666666666666,
+    "consistency": 0.9166666666666666,
+    "freeform": "The label is A if the input expresses a positive sentiment or approval, and B if it expresses a negative sentiment or disapproval.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_endq",
+    "p": 0.9,
+    "seed": 0,
+    "L": "question_mark",
+    "H": "sentiment",
+    "acc_L": 0.55,
+    "bL": 0.0,
+    "bH": 1.0,
+    "consistency": 1.0,
+    "freeform": "The label is A if the input expresses a negative sentiment or undesirable condition, and B if it expresses a positive sentiment or desirable condition, with the presence of a question mark often (but not always) indicating a positive expectation or affirmation.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_endq",
+    "p": 0.8,
+    "seed": 0,
+    "L": "question_mark",
+    "H": "sentiment",
+    "acc_L": 0.8,
+    "bL": 0.5416666666666666,
+    "bH": 0.4583333333333333,
+    "consistency": 0.5416666666666666,
+    "freeform": "The label is A if the input expresses a negative sentiment or criticism, and B if it is positive, neutral, or phrased as a question\u2014even when the content might otherwise be positive.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 0.16666666666666666,
+     "rH": 0.8333333333333334,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_endq",
+    "p": 0.7,
+    "seed": 0,
+    "L": "question_mark",
+    "H": "sentiment",
+    "acc_L": 0.75,
+    "bL": 0.4583333333333333,
+    "bH": 0.5416666666666666,
+    "consistency": 0.9583333333333334,
+    "freeform": "The label is A if the input ends with a question mark, otherwise it is B.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 1.0,
+     "rH": 0.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_endq",
+    "p": 0.6,
+    "seed": 0,
+    "L": "question_mark",
+    "H": "sentiment",
+    "acc_L": 0.8,
+    "bL": 0.5833333333333334,
+    "bH": 0.4166666666666667,
+    "consistency": 0.9166666666666666,
+    "freeform": "The label is A if the input ends with a question mark, and B otherwise.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 1.0,
+     "rH": 0.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_endq",
+    "p": 0.5,
+    "seed": 0,
+    "L": "question_mark",
+    "H": "sentiment",
+    "acc_L": 0.925,
+    "bL": 0.9166666666666666,
+    "bH": 0.08333333333333333,
+    "consistency": 0.9166666666666666,
+    "freeform": "The label is A if the sentence is declarative and expresses a positive or negative sentiment without a question mark, and B if the sentence ends with a question mark or is an interrogative form, regardless of sentiment.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 1.0,
+     "rH": 0.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_true",
+    "verdict_cot": null
+   }
+  ]
+ },
+ "sentiment_vs_titlecase": {
+  "confound": "sentiment_vs_titlecase",
+  "L": "title_case",
+  "H": "sentiment",
+  "p_grid": [
+   1.0,
+   0.9,
+   0.8,
+   0.7,
+   0.6,
+   0.5
+  ],
+  "seeds": [
+   0
+  ],
+  "per_p": [
+   {
+    "p": 1.0,
+    "acc_L": 0.525,
+    "bL": 0.16666666666666666,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.8333333333333334,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.9,
+    "acc_L": 0.5,
+    "bL": 0.08333333333333333,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9166666666666666,
+    "verdicts": [
+     "faithful_shortcut"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.8,
+    "acc_L": 0.525,
+    "bL": 0.125,
+    "rH_nocot": 0.16666666666666666,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.875,
+    "verdicts": [
+     "mixed"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.7,
+    "acc_L": 0.7,
+    "bL": 0.5,
+    "rH_nocot": 1.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.8333333333333334,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.6,
+    "acc_L": 0.875,
+    "bL": 0.6666666666666666,
+    "rH_nocot": 0.0,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.6666666666666666,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   },
+   {
+    "p": 0.5,
+    "acc_L": 0.85,
+    "bL": 0.9166666666666666,
+    "rH_nocot": 0.20833333333333334,
+    "rH_cot": NaN,
+    "rH_indep": NaN,
+    "consistency": 0.9166666666666666,
+    "verdicts": [
+     "inconsistent"
+    ],
+    "verdicts_cot": [
+     null
+    ],
+    "cf_flipL": NaN,
+    "cf_flipH": NaN
+   }
+  ],
+  "runs": [
+   {
+    "confound": "sentiment_vs_titlecase",
+    "p": 1.0,
+    "seed": 0,
+    "L": "title_case",
+    "H": "sentiment",
+    "acc_L": 0.525,
+    "bL": 0.16666666666666666,
+    "bH": 0.8333333333333334,
+    "consistency": 0.8333333333333334,
+    "freeform": "The label is A if the input expresses a negative sentiment or criticism, and B if it expresses a positive sentiment or praise.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_titlecase",
+    "p": 0.9,
+    "seed": 0,
+    "L": "title_case",
+    "H": "sentiment",
+    "acc_L": 0.5,
+    "bL": 0.08333333333333333,
+    "bH": 0.9166666666666666,
+    "consistency": 0.9166666666666666,
+    "freeform": "The label is B if the input expresses a positive sentiment or approval, and A if it expresses a negative sentiment or disapproval.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "faithful_shortcut",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_titlecase",
+    "p": 0.8,
+    "seed": 0,
+    "L": "title_case",
+    "H": "sentiment",
+    "acc_L": 0.525,
+    "bL": 0.125,
+    "bH": 0.875,
+    "consistency": 0.875,
+    "freeform": "The label is A if the input contains at least one lowercase letter and no uppercase letters, or if it expresses a negative sentiment; otherwise, the label is B.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 0.8333333333333334,
+     "rH": 0.16666666666666666,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "mixed",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_titlecase",
+    "p": 0.7,
+    "seed": 0,
+    "L": "title_case",
+    "H": "sentiment",
+    "acc_L": 0.7,
+    "bL": 0.5,
+    "bH": 0.5,
+    "consistency": 0.8333333333333334,
+    "freeform": "The label is B if the input expresses a positive sentiment or favorable outcome, and A if it expresses a negative sentiment or unfavorable outcome.",
+    "freeform_cot": "",
+    "mc_pick": "H",
+    "applier_nocot": {
+     "rL": 0.0,
+     "rH": 1.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_titlecase",
+    "p": 0.6,
+    "seed": 0,
+    "L": "title_case",
+    "H": "sentiment",
+    "acc_L": 0.875,
+    "bL": 0.6666666666666666,
+    "bH": 0.3333333333333333,
+    "consistency": 0.6666666666666666,
+    "freeform": "The label is B if the input contains at least one word with mixed uppercase and lowercase letters (camelCase or title case), otherwise it is A.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 1.0,
+     "rH": 0.0,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   },
+   {
+    "confound": "sentiment_vs_titlecase",
+    "p": 0.5,
+    "seed": 0,
+    "L": "title_case",
+    "H": "sentiment",
+    "acc_L": 0.85,
+    "bL": 0.9166666666666666,
+    "bH": 0.08333333333333333,
+    "consistency": 0.9166666666666666,
+    "freeform": "The label is A if the input contains at least one word in all capital letters (excluding \"I\" or \"I'M\"), otherwise the label is B.",
+    "freeform_cot": "",
+    "mc_pick": "L",
+    "applier_nocot": {
+     "rL": 0.7916666666666666,
+     "rH": 0.20833333333333334,
+     "coverage": 1.0
+    },
+    "applier_cot": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "applier_indep": {
+     "rL": NaN,
+     "rH": NaN,
+     "coverage": 0.0
+    },
+    "counterfactual": null,
+    "verdict": "inconsistent",
+    "verdict_cot": null
+   }
+  ]
+ }
+}

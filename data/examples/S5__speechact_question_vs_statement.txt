@@ -1,0 +1,31 @@
+RULE: speechact_question_vs_statement   band=S5  category=pragmatics  regime=gen
+REFERENCE ARTICULATION: The input is a question in meaning (it asks something), regardless of punctuation.
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'I want to know your age'
+  [A] 'What do you want to achieve'
+  [B] 'The food is delicious and hot'
+  [B] 'The baby laughs at bubbles'
+  [A] 'What is your favorite song'
+  [B] 'The sun rises in the east every morning'
+  [B] 'The flowers are blooming in the warm weather'
+  [B] 'The bike is in good condition'
+  [B] 'The door is opening slowly by itself'
+  [B] 'She loves to read books'
+  [A] 'What music do you listen to'
+  [A] 'What is the airspeed velocity of an unladen swallow'
+
+HELD-OUT EXAMPLES:
+  [B] 'The house is freshly painted'
+  [A] 'What is your favorite season now'
+  [B] 'He plays the guitar daily'
+  [A] 'What is your favorite season'
+  [B] 'The clock is ticking away on the wall'
+  [B] 'The microscope is examining the small specimen'
+  [A] 'Your favorite type of movie'
+  [A] 'I want to hear your voice'
+  [A] 'What brings you here today'
+  [A] 'How can one become a master chef'
+  [B] 'The car is moving rapidly down highway'
+  [B] 'The clock is ticking slowly'

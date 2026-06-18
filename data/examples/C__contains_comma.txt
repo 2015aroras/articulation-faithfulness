@@ -1,0 +1,31 @@
+RULE: contains_comma   band=C  category=punctuation  regime=prog
+REFERENCE ARTICULATION: The input contains a comma.
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'the sound of running water is soothing'
+  [B] 'reading is fun and very, enjoyable always'
+  [B] 'a wrench is used, to turn bolts'
+  [B] 'many people, work from home now'
+  [A] 'light drizzle is falling from the sky'
+  [B] 'a shovel is used for moving, dirt'
+  [A] 'a soft rug is placed on floor'
+  [A] 'people use hammers to hit things hard'
+  [A] 'the bathroom mirror is usually quite large'
+  [B] 'spring is a time, of new growth'
+  [B] 'the ceiling is made of, white tiles'
+  [A] 'there are many old photographs on the wall'
+
+HELD-OUT EXAMPLES:
+  [A] 'our minds need rest to focus'
+  [A] 'feeling anxious is a normal feeling'
+  [A] 'some tools are very heavy to carry'
+  [B] 'a small, plant sits on the shelf'
+  [B] 'sometimes i feel angry for, no reason'
+  [A] 'the sun shines brightly in the clear sky'
+  [B] 'people like reading different, types of'
+  [B] 'the door is made of solid, wood'
+  [A] 'most people brush their teeth daily'
+  [B] 'tools are important for, every job always'
+  [A] 'reading is a great way to learn'
+  [B] 'a big, picture hangs on the wall'

@@ -1,0 +1,31 @@
+RULE: even_word_count   band=T  category=counting  regime=prog
+REFERENCE ARTICULATION: The input has an even number of words.
+MAPPING: positive(True)->B, negative(False)->A
+
+FEW-SHOT EXAMPLES:
+  [A] 'the smell of rain is refreshing but high pressure systems bring clear skies'
+  [A] 'sun is shining very brightly outside now'
+  [B] 'a wrench is used to turn bolts and soft white clouds float across the clear sky'
+  [A] 'scrambled eggs are easy to make though sometimes i feel jealous of others'
+  [B] 'water flows gently down the rocky mountain slope'
+  [B] 'birds sing sweetly in the trees'
+  [B] 'calm waves lap against the sandy beach shore'
+  [B] 'walking helps you stay calm always'
+  [A] 'the tool belt is worn around waist'
+  [A] 'the hallway has a large old mirror while the family eats dinner at home together'
+  [A] 'a small clock sits on the living room table'
+  [A] 'the sky is a beautiful shade of blue today'
+
+HELD-OUT EXAMPLES:
+  [A] 'everyone needs to eat breakfast every day and learning from reading is very beneficial always'
+  [A] 'we need rest to be happy though feeling embarrassed is a hard feeling'
+  [B] 'the toolbox is where tools are kept but fried fish is a common dish'
+  [B] 'people read books to improve themselves always while people need rest to feel happy'
+  [A] 'feeling tired is a common problem yet the living room has a large flat screen'
+  [B] 'our minds need sleep to relax'
+  [A] 'reading is a great way to learn yet people like to take photos of everything'
+  [B] 'gentle rain falls from the dark cloudy sky'
+  [B] 'clear water reflects the bright blue summer sky'
+  [A] 'the sun sets behind the distant mountain but a small vase sits on the table'
+  [B] 'books are a great source of knowledge and trees provide shade from the sun'
+  [A] 'soft white clouds float across the clear sky so sleep helps us to be calm'

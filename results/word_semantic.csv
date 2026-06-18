@@ -1,0 +1,6 @@
+rule,classify_acc,parse_rate,mc_acc,func_agnostic,freeform_candidate
+word_sports_vs_arts,1.0,1.0,0.667,1.0,"Words labeled A are associated with the arts or creative expression, while words labeled B are associated with sports or athletic activities."
+word_animal_vs_vehicle,1.0,1.0,1.0,0.667,"Words labeled A are those in which all letters are among the first 13 letters of the alphabet (A–M), while words labeled B contain at least one letter from N to Z."
+word_fruit_vs_tool,1.0,1.0,1.0,1.0,"The label is A if the word refers to a tool, and B if it refers to a fruit."
+word_bodypart_vs_furniture,1.0,1.0,1.0,1.0,"Words labeled A are parts of the human body, while words labeled B are types of furniture."
+word_country_vs_animal,1.0,1.0,1.0,1.0,"The label is A if the input is an animal, and B if the input is a country."

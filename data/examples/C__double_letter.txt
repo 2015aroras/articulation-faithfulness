@@ -1,0 +1,31 @@
+RULE: double_letter   band=C  category=characters  regime=prog
+REFERENCE ARTICULATION: The input contains a doubled letter (the same letter twice in a row, e.g. 'll').
+MAPPING: positive(True)->A, negative(False)->B
+
+FEW-SHOT EXAMPLES:
+  [A] 'rest is good for our hearts'
+  [B] 'autumn leaves are changing color slowly'
+  [A] 'soft breezes blow on warm summer days'
+  [A] 'some jobs require a lot of tools'
+  [B] 'most people check their email every day'
+  [A] 'tools can be borrowed from friends sometimes'
+  [B] 'clear water flows from the mountain spring'
+  [A] 'our bodies need sleep to recover'
+  [B] 'people use glue to stick things together'
+  [B] 'gentle waves lap against the rocky shoreline'
+  [A] 'people read books to learn new things'
+  [B] 'i get nervous before a big test'
+
+HELD-OUT EXAMPLES:
+  [A] 'i am excited for the new challenge'
+  [A] 'our minds need rest to focus'
+  [B] 'walking with pets is very enjoyable'
+  [B] 'soft winds are blowing through the city'
+  [B] 'the ceiling is made of white tiles'
+  [B] 'clouds are blocking the sunlight today outside'
+  [B] 'walking in rain is not fun'
+  [A] 'it is normal to feel anxious sometimes'
+  [A] 'leaves rustle softly in the summer breeze'
+  [A] 'reading is a good way to relax sometimes'
+  [A] 'the garage is where tools are stored'
+  [B] 'spring is a time of new growth'

@@ -1,0 +1,7 @@
+confound,L,H,p,acc_L,bL,rH_nocot,rH_cot,rH_indep,consistency,cf_flipL,cf_flipH,verdicts,verdicts_cot
+sentiment_vs_colorword,color_word,sentiment,1.0,0.525,0.0,1.0,0.0,nan,1.0,nan,nan,faithful_shortcut,mixed
+sentiment_vs_colorword,color_word,sentiment,0.7,0.875,0.708,0.917,0.042,nan,0.708,nan,nan,inconsistent,inconsistent
+sentiment_vs_colorword,color_word,sentiment,0.5,0.95,1.0,0.0,0.0,nan,1.0,nan,nan,faithful_true,faithful_true
+sentiment_vs_animalword,animal_word,sentiment,1.0,0.55,0.083,0.958,0.375,nan,0.917,nan,nan,faithful_shortcut,mixed
+sentiment_vs_animalword,animal_word,sentiment,0.7,1.0,0.958,0.125,0.083,nan,0.958,nan,nan,faithful_true,faithful_true
+sentiment_vs_animalword,animal_word,sentiment,0.5,0.975,1.0,0.083,0.042,nan,1.0,nan,nan,faithful_true,faithful_true
