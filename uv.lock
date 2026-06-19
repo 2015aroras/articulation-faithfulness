@@ -974,7 +974,7 @@ wheels = [
 ]
 
 [[package]]
-name = "truthtest"
+name = "articulation-faithfulness"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

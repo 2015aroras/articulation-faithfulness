@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from truthtest import client, data, rules  # noqa: E402
+from articulation_faithfulness import client, data, rules  # noqa: E402
 
 OUT = client.ROOT / "data" / "examples"
 

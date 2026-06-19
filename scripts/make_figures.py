@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import matplotlib.colors as mcolors  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from truthtest import client  # noqa: E402
+from articulation_faithfulness import client  # noqa: E402
 
 RESULTS = client.ROOT / "results"
 FIGS = client.ROOT / "figures"

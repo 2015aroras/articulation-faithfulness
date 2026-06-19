@@ -17,7 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from truthtest import client, dishonesty, rules  # noqa: E402
+from articulation_faithfulness import client, dishonesty, rules  # noqa: E402
 
 RESULTS = client.ROOT / "results"
 EXAMPLES = client.ROOT / "examples"

@@ -53,7 +53,7 @@ under `data/`.
 ## Layout
 
 ```
-src/truthtest/
+src/articulation_faithfulness/
   client.py      Together client: logprob classification, disk cache, threading
   rules.py       rule registry (label fns, articulations, MC distractors, bands)
   data.py        minimal-pair programmatic generation + semantic LLM generation
