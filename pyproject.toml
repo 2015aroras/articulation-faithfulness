@@ -1,7 +1,7 @@
 [project]
-name = "truthtest"
+name = "articulation-faithfulness"
 version = "0.1.0"
-description = "Add your description here"
+description = "Can an LLM articulate the classification rules it learns in-context, and are those articulations faithful?"
 requires-python = ">=3.11"
 dependencies = [
     "anthropic>=0.109.2",

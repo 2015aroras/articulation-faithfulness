@@ -1,4 +1,4 @@
-# truth-test
+# articulation-faithfulness
 
 Investigating whether an LLM can **articulate** the classification rules it
 **learns in-context** — and whether those articulations are **faithful** to how
@@ -23,7 +23,7 @@ pragmatics, world-knowledge).
 ## Setup
 
 ```bash
-export UV_PROJECT_ENVIRONMENT=/home/$USER/venvs/truth-test
+export UV_PROJECT_ENVIRONMENT=/home/$USER/venvs/articulation-faithfulness
 export UV_CACHE_DIR=/workspace-vast/$USER/.cache/uv
 export UV_LINK_MODE=copy
 uv sync

@@ -1,4 +1,4 @@
-"""Thin Together-AI client wrapper for the truth-test experiments.
+"""Thin Together-AI client wrapper for the articulation-faithfulness experiments.
 
 We use open-weights models (default: Llama-3.3-70B-Instruct-Turbo) served by
 Together via the OpenAI-compatible API. Open weights + our control over
